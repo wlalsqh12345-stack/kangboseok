@@ -1,0 +1,847 @@
+﻿understat_player_id,understat_name,understat_clubs,last_understat_season,tm_player_id,tm_name,tm_current_club,match_method,match_score,best_guess_tm_id,best_guess_tm_name,tm_id_conflict,needs_review
+5,Fabian Holland,Darmstadt,2023,54846,Fabian Holland,SV Darmstadt 98,exact_name,100,,,False,False
+9,Tobias Kempe,Darmstadt,2023,42072,Tobias Kempe,SV Darmstadt 98,exact_name,100,,,False,False
+22,John Brooks,Hoffenheim,2023,124732,John Brooks,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+28,Mitchell Weiser,Werder Bremen,2024,119211,Mitchell Weiser,SV Werder Bremen,exact_name,100,,,False,False
+35,Genki Haraguchi,VfB Stuttgart,2023,79377,Genki Haraguchi,VfB Stuttgart,exact_name,100,,,False,False
+40,Stefan Bell,Mainz 05,2025,82350,Stefan Bell,1.FSV Mainz 05,exact_name,100,,,False,False
+65,Timo Werner,RasenBallsport Leipzig,2025,170527,Timo Werner,RB Leipzig,exact_name,100,,,False,False
+73,Oliver Baumann,Hoffenheim,2025,55089,Oliver Baumann,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+74,Pavel Kaderábek,Hoffenheim,2024,143798,Pavel Kaderabek,AC Sparta Prague,exact_name,100,,,False,False
+75,Niklas Süle,Borussia Dortmund,2025,166601,Niklas Süle,Borussia Dortmund,exact_name,100,,,False,False
+82,Nadiem Amiri,"Bayer Leverkusen, Mainz 05",2025,232454,Nadiem Amiri,1.FSV Mainz 05,exact_name,100,,,False,False
+83,Kevin Volland,Union Berlin,2024,82009,Kevin Volland,1.FC Union Berlin,exact_name,100,,,False,False
+88,Mark Uth,FC Cologne,2023,112935,Mark Uth,1.FC Köln,exact_name,100,,,False,False
+106,Waldemar Anton,"Borussia Dortmund, VfB Stuttgart",2025,193004,Waldemar Anton,Borussia Dortmund,exact_name,100,,,False,False
+116,Florian Grillitsch,Hoffenheim,2024,195736,Florian Grillitsch,SC Braga,exact_name,100,,,False,False
+125,Maximilian Eggestein,Freiburg,2025,190284,Maximilian Eggestein,SC Freiburg,exact_name,100,,,False,False
+126,Michael Zetterer,"Eintracht Frankfurt, Werder Bremen",2025,196813,Michael Zetterer,SV Werder Bremen,exact_name,100,,,False,False
+127,Timo Horn,Bochum,2024,84938,Timo Horn,VfL Bochum,exact_name,100,,,False,False
+129,Dominique Heintz,FC Cologne,2025,110036,Dominique Heintz,1.FC Köln,exact_name,100,,,False,False
+133,Kevin Vogt,"Hoffenheim, Union Berlin",2024,84435,Kevin Vogt,1.FC Union Berlin,exact_name,100,,,False,False
+139,Simon Zoller,Bochum,2023,79967,Simon Zoller,FC St. Pauli,exact_name,100,,,False,False
+140,Yannick Gerhardt,Wolfsburg,2025,119277,Yannick Gerhardt,VfL Wolfsburg,exact_name,100,,,False,False
+150,Josuha Guilavogui,Mainz 05,2023,93704,Josuha Guilavogui,1.FSV Mainz 05,exact_name,100,,,False,False
+153,Maximilian Arnold,Wolfsburg,2025,117674,Maximilian Arnold,VfL Wolfsburg,exact_name,100,,,False,False
+159,Koen Casteels,Wolfsburg,2023,108880,Koen Casteels,Al-Qadsiah Saudi Football Club,exact_name,100,,,False,False
+161,Robin Knoche,Union Berlin,2023,94201,Robin Knoche,1.FC Union Berlin,exact_name,100,,,False,False
+169,Lewis Holtby,Holstein Kiel,2024,55508,Lewis Holtby,NAC Breda,exact_name,100,,,False,False
+171,Michael Gregoritsch,"Augsburg, Freiburg",2025,120205,Michael Gregoritsch,FC Augsburg,exact_name,100,,,False,False
+183,Jonathan Tah,"Bayer Leverkusen, Bayern Munich",2025,196357,Jonathan Tah,Bayern Munich,exact_name,100,,,False,False
+187,Christoph Kramer,Borussia M.Gladbach,2023,82097,Christoph Kramer,Borussia Mönchengladbach,exact_name,100,,,False,False
+188,Kevin Kampl,RasenBallsport Leipzig,2025,53418,Kevin Kampl,RB Leipzig,exact_name,100,,,False,False
+201,Tony Jantschke,Borussia M.Gladbach,2023,47587,Tony Jantschke,Borussia Mönchengladbach,exact_name,100,,,False,False
+204,Granit Xhaka,Bayer Leverkusen,2024,111455,Granit Xhaka,Sunderland AFC,exact_name,100,,,False,False
+205,Mahmoud Dahoud,"Eintracht Frankfurt, VfB Stuttgart",2025,191422,Mahmoud Dahoud,Eintracht Frankfurt,exact_name,100,,,False,False
+211,Marvin Schulz,Holstein Kiel,2024,168678,Marvin Schulz,Holstein Kiel,exact_name,100,,,False,False
+212,Nico Elvedi,Borussia M.Gladbach,2025,192635,Nico Elvedi,Borussia Mönchengladbach,exact_name,100,,,False,False
+213,Thorgan Hazard,Borussia Dortmund,2023,102226,Thorgan Hazard,RSC Anderlecht,exact_name,100,,,False,False
+214,Tobias Sippel,Borussia M.Gladbach,2024,31653,Tobias Sippel,Borussia Mönchengladbach,exact_name,100,,,False,False
+217,Manuel Neuer,Bayern Munich,2025,17259,Manuel Neuer,Bayern Munich,exact_name,100,,,False,False
+223,Joshua Kimmich,Bayern Munich,2025,161056,Joshua Kimmich,Bayern Munich,exact_name,100,,,False,False
+224,Thomas Müller,Bayern Munich,2024,58358,Thomas Müller,Vancouver Whitecaps FC,exact_name,100,,,False,False
+226,Kingsley Coman,Bayern Munich,2024,243714,Kingsley Coman,Al-Nassr Football Club,exact_name,100,,,False,False
+228,Sebastian Rode,Eintracht Frankfurt,2023,44466,Sebastian Rode,Eintracht Frankfurt,exact_name,100,,,False,False
+231,Sven Ulreich,Bayern Munich,2025,40680,Sven Ulreich,Bayern Munich,exact_name,100,,,False,False
+239,Pascal Groß,Borussia Dortmund,2025,82873,Pascal Groß,Borussia Dortmund,exact_name,100,,,False,False
+247,Danilo Soares,Bochum,2023,154396,Danilo Soares,VfL Bochum,exact_name,100,,,False,False
+249,Danny da Costa,Mainz 05,2025,85906,Danny da Costa,1.FSV Mainz 05,exact_name,100,,,False,False
+256,Jens Grahl,Eintracht Frankfurt,2023,40034,Jens Grahl,Eintracht Frankfurt,exact_name,100,,,False,False
+261,Julian Brandt,Borussia Dortmund,2025,187492,Julian Brandt,Borussia Dortmund,exact_name,100,,,False,False
+262,Leonardo Bittencourt,Werder Bremen,2025,93844,Leonardo Bittencourt,SV Werder Bremen,exact_name,100,,,False,False
+267,Philipp Max,Eintracht Frankfurt,2023,111275,Philipp Max,Gamba Osaka,exact_name,100,,,False,False
+269,Dominik Kohr,Mainz 05,2025,118847,Dominik Kohr,1.FSV Mainz 05,exact_name,100,,,False,False
+281,Lukas Hradecky,Bayer Leverkusen,2024,48015,Lukas Hradecky,AS Monaco,exact_name,100,,,False,False
+282,Makoto Hasebe,Eintracht Frankfurt,2023,39259,Makoto Hasebe,Eintracht Frankfurt,exact_name,100,,,False,False
+294,Gian-Luca Waldschmidt,FC Cologne,2025,196095,Luca Waldschmidt,1.FC Köln,fuzzy_high,100,,,False,False
+315,Matthias Ginter,Freiburg,2025,124502,Matthias Ginter,SC Freiburg,exact_name,100,,,False,False
+319,Marco Reus,Borussia Dortmund,2023,35207,Marco Reus,Los Angeles Galaxy,exact_name,100,,,False,False
+320,Jonas Hofmann,Bayer Leverkusen,2025,7161,Jonas Hofmann,Bayer 04 Leverkusen,exact_name,100,,,False,False
+326,Pascal Stenzel,VfB Stuttgart,2025,195246,Pascal Stenzel,VfB Stuttgart,exact_name,100,,,False,False
+335,Leon Goretzka,Bayern Munich,2025,153084,Leon Goretzka,Bayern Munich,exact_name,100,,,False,False
+337,Leroy Sané,Bayern Munich,2024,192565,Leroy Sané,Galatasaray,exact_name,100,,,False,False
+339,Eric Maxim Choupo-Moting,Bayern Munich,2023,45660,Eric-Maxim Choupo-Moting,Red Bull New York,exact_name,100,,,False,False
+359,Timothy Chandler,Eintracht Frankfurt,2025,49723,Timothy Chandler,Eintracht Frankfurt,exact_name,100,,,False,False
+370,Marvin Friedrich,Borussia M.Gladbach,2025,196231,Marvin Friedrich,Borussia Mönchengladbach,exact_name,100,,,False,False
+372,Julian Weigl,Borussia M.Gladbach,2024,196792,Julian Weigl,Al-Qadsiah Saudi Football Club,exact_name,100,,,False,False
+373,Mats Hummels,Borussia Dortmund,2023,39728,Mats Hummels,Associazione Sportiva Roma,exact_name,100,,,False,False
+378,Milos Pantovic,Union Berlin,2023,232144,Milos Pantovic,OFK Beograd,manual,100,,,False,False
+418,Niklas Stark,Werder Bremen,2025,162434,Niklas Stark,SV Werder Bremen,exact_name,100,,,False,False
+419,Maximilian Mittelstädt,VfB Stuttgart,2025,282660,Maximilian Mittelstädt,VfB Stuttgart,exact_name,100,,,False,False
+420,Patrick Herrmann,Borussia M.Gladbach,2023,32711,Patrick Herrmann,Borussia Mönchengladbach,exact_name,100,,,False,False
+422,Mario Götze,Eintracht Frankfurt,2025,74842,Mario Götze,Eintracht Frankfurt,exact_name,100,,,False,False
+435,Benjamin Henrichs,RasenBallsport Leipzig,2025,202591,Benjamin Henrichs,RB Leipzig,exact_name,100,,,False,False
+449,Robin Zentner,Mainz 05,2025,160963,Robin Zentner,1.FSV Mainz 05,exact_name,100,,,False,False
+604,Emre Can,Borussia Dortmund,2025,119296,Emre Can,Borussia Dortmund,exact_name,100,,,False,False
+643,Eric Dier,Bayern Munich,2024,175722,Eric Dier,AS Monaco,exact_name,100,,,False,False
+646,Christian Eriksen,Wolfsburg,2025,69633,Christian Eriksen,VfL Wolfsburg,exact_name,100,,,False,False
+647,Harry Kane,Bayern Munich,2025,132098,Harry Kane,Bayern Munich,exact_name,100,,,False,False
+855,Cristian Gamboa,Bochum,2024,121686,Cristian Gamboa,VfL Bochum,exact_name,100,,,False,False
+956,Andrej Kramaric,Hoffenheim,2025,46580,Andrej Kramaric,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+983,Kevin Mbabu,Augsburg,2023,183321,Kevin Mbabu,FC Midtjylland,exact_name,100,,,False,False
+993,Serge Gnabry,Bayern Munich,2025,159471,Serge Gnabry,Bayern Munich,exact_name,100,,,False,False
+1055,Aleix García,Bayer Leverkusen,2025,261504,Aleix García,Bayer 04 Leverkusen,exact_name,100,,,False,False
+1139,Silvan Widmer,Mainz 05,2025,168989,Silvan Widmer,1.FSV Mainz 05,exact_name,100,,,False,False
+1236,Patrik Schick,Bayer Leverkusen,2025,242086,Patrik Schick,Bayer 04 Leverkusen,exact_name,100,,,False,False
+1277,Roland Sallai,Freiburg,2024,332798,Roland Sallai,Galatasaray,exact_name,100,,,False,False
+1287,Leonardo Bonucci,Union Berlin,2023,39983,Leonardo Bonucci,Fenerbahce,exact_name,100,,,False,False
+1427,Kevin Diks,Borussia M.Gladbach,2025,335209,Kevin Diks,Borussia Mönchengladbach,exact_name,100,,,False,False
+1673,Edimilson Fernandes,Mainz 05,2023,247555,Edimilson Fernandes,BSC Young Boys,exact_name,100,,,False,False
+1678,Michy Batshuayi,Eintracht Frankfurt,2025,179184,Michy Batshuayi,Eintracht Frankfurt,exact_name,100,,,False,False
+2203,Emiliano Buendía,Bayer Leverkusen,2024,321247,Emiliano Buendía,Aston Villa,exact_name,100,,,False,False
+2253,Lucas Vázquez,Bayer Leverkusen,2025,221316,Lucas Vázquez,Bayer 04 Leverkusen,exact_name,100,,,False,False
+2543,Borja Iglesias,Bayer Leverkusen,2023,278359,Borja Iglesias,Celta de Vigo,exact_name,100,,,False,False
+2611,Philipp Lienhart,Freiburg,2025,225657,Philipp Lienhart,SC Freiburg,exact_name,100,,,False,False
+2631,Karim Onisiwo,Mainz 05,2024,119234,Karim Onisiwo,Fußballclub Red Bull Salzburg,exact_name,100,,,False,False
+2639,Alexander Nübel,VfB Stuttgart,2025,195778,Alexander Nübel,VfB Stuttgart,exact_name,100,,,False,False
+2663,Felix Passlack,Bochum,2024,274461,Felix Passlack,Hibernian FC,exact_name,100,,,False,False
+2665,Jeffrey Gouweleeuw,Augsburg,2025,106405,Jeffrey Gouweleeuw,FC Augsburg,exact_name,100,,,False,False
+2691,Milos Veljkovic,Werder Bremen,2024,202228,Milos Veljkovic,Red Star Belgrade,exact_name,100,,,False,False
+2693,Marius Wolf,"Augsburg, Borussia Dortmund",2025,193900,Marius Wolf,FC Augsburg,exact_name,100,,,False,False
+2699,Finn Porath,Holstein Kiel,2024,241307,Finn Porath,Holstein Kiel,exact_name,100,,,False,False
+3286,Kevin Trapp,Eintracht Frankfurt,2024,45672,Kevin Trapp,Paris FC,exact_name,100,,,False,False
+3310,Alassane Pléa,Borussia M.Gladbach,2024,167329,Alassane Pléa,PSV Eindhoven,exact_name,100,,,False,False
+3314,Franck Honorat,Borussia M.Gladbach,2025,229006,Franck Honorat,Borussia Mönchengladbach,exact_name,100,,,False,False
+3339,Jérôme Roussillon,Union Berlin,2024,127076,Jérôme Roussillon,1.FC Union Berlin,exact_name,100,,,False,False
+3347,Ellyes Skhiri,Eintracht Frankfurt,2025,290587,Ellyes Skhiri,Eintracht Frankfurt,exact_name,100,,,False,False
+3349,Ramy Bensebaini,Borussia Dortmund,2025,284732,Ramy Bensebaini,Borussia Dortmund,exact_name,100,,,False,False
+3393,Bouna Sarr,Bayern Munich,2023,190685,Bouna Sarr,FC Metz,exact_name,100,,,False,False
+3455,Raphael Guerreiro,Bayern Munich,2025,170986,Raphaël Guerreiro,Bayern Munich,exact_name,100,,,False,False
+3682,Jordan Siebatcheu,"Borussia M.Gladbach, Union Berlin",2024,,,,not_in_tm_data,,,,False,False
+3699,Aissa Laidouni,Union Berlin,2023,233782,Aïssa Laïdouni,,exact_name,100,,,False,False
+3738,Serhou Guirassy,"Borussia Dortmund, VfB Stuttgart",2025,270541,Serhou Guirassy,Borussia Dortmund,exact_name,100,,,False,False
+3743,Lucas Tousart,Union Berlin,2024,353948,Lucas Tousart,Stade Brestois 29,exact_name,100,,,False,False
+3800,Steve Mounie,Augsburg,2024,238639,Steve Mounié,Alanyaspor,exact_name,100,,,False,False
+3918,Ivan Prtajin,Union Berlin,2024,340700,Ivan Prtajin,1.FC Union Berlin,exact_name,100,,,False,False
+4243,Christian Günter,Freiburg,2025,93707,Christian Günter,SC Freiburg,exact_name,100,,,False,False
+4247,Maximilian Philipp,Freiburg,2025,143891,Maximilian Philipp,SC Freiburg,exact_name,100,,,False,False
+4250,Nicolas Höfler,Freiburg,2025,55099,Nicolas Höfler,SC Freiburg,exact_name,100,,,False,False
+4271,Janik Haberer,Union Berlin,2025,177779,Janik Haberer,1.FC Union Berlin,exact_name,100,,,False,False
+4280,Davie Selke,FC Cologne,2023,178459,Davie Selke,Basaksehir FK,exact_name,100,,,False,False
+4284,Alexander Brunst,Darmstadt,2023,146693,Alexander Brunst,SV Darmstadt 98,exact_name,100,,,False,False
+4306,Patrick Drewes,Bochum,2024,94192,Patrick Drewes,Borussia Dortmund,exact_name,100,,,False,False
+4312,Marnon Busch,FC Heidenheim,2025,117478,Marnon Busch,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+4313,Janis Blaswich,"Bayer Leverkusen, RasenBallsport Leipzig",2025,81173,Janis Blaswich,Bayer 04 Leverkusen,exact_name,100,,,False,False
+4329,Marvin Ducksch,Werder Bremen,2024,125103,Marvin Ducksch,SV Werder Bremen,exact_name,100,,,False,False
+4335,Nicolai Rapp,Werder Bremen,2023,185427,Nicolai Rapp,SV Werder Bremen,exact_name,100,,,False,False
+4340,Grischa Prömel,Hoffenheim,2025,234029,Grischa Prömel,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+4376,Marvin Schwäbe,FC Cologne,2025,160929,Marvin Schwäbe,1.FC Köln,exact_name,100,,,False,False
+5113,Santos Borré,Werder Bremen,2023,323831,Rafael Borré,Club Atlético River Plate,manual,100,,,False,False
+5217,Anthony Jung,"Freiburg, Werder Bremen",2025,58995,Anthony Jung,SC Freiburg,exact_name,100,,,False,False
+5225,Bakery Jatta,Hamburger SV,2025,415194,Bakery Jatta,Hamburger SV,exact_name,100,,,False,False
+5231,Florian Kainz,FC Cologne,2025,106270,Florian Kainz,1.FC Köln,exact_name,100,,,False,False
+5235,Aymen Barkok,Mainz 05,2024,315332,Aymen Barkok,1.FSV Mainz 05,exact_name,100,,,False,False
+5238,Jordan Torunarigha,Hamburger SV,2025,227110,Jordan Torunarigha,Hamburger SV,exact_name,100,,,False,False
+5241,Péter Gulácsi,RasenBallsport Leipzig,2025,57071,Péter Gulácsi,RB Leipzig,exact_name,100,,,False,False
+5243,Dayotchanculle Upamecano,Bayern Munich,2025,344695,Dayot Upamecano,Bayern Munich,manual,100,,,False,False
+5245,Bernardo,"Bochum, Hoffenheim",2025,364258,Bernardo,TSG 1899 Hoffenheim,exact_name+club,100,,,False,False
+5247,Naby Keita,Werder Bremen,2023,302215,Naby Keïta,SV Werder Bremen,exact_name,100,,,False,False
+5248,Marcel Sabitzer,Borussia Dortmund,2025,106987,Marcel Sabitzer,Borussia Dortmund,exact_name,100,,,False,False
+5249,Emil Forsberg,RasenBallsport Leipzig,2023,111078,Emil Forsberg,Red Bull New York,exact_name,100,,,False,False
+5250,Yussuf Poulsen,"Hamburger SV, RasenBallsport Leipzig",2025,157635,Yussuf Poulsen,Hamburger SV,exact_name,100,,,False,False
+5251,Rani Khedira,Union Berlin,2025,124410,Rani Khedira,1.FC Union Berlin,exact_name,100,,,False,False
+5253,Benno Schmitz,FC Cologne,2023,160968,Benno Schmitz,1.FC Köln,exact_name,100,,,False,False
+5256,Oliver Burke,"Union Berlin, Werder Bremen",2025,341317,Oliver Burke,1.FC Union Berlin,exact_name,100,,,False,False
+5257,Willi Orban,RasenBallsport Leipzig,2025,93740,Willi Orbán,RB Leipzig,exact_name,100,,,False,False
+5258,László Bénes,Union Berlin,2024,243188,László Bénes,Kayserispor,exact_name,100,,,False,False
+5260,Andreas Luthe,Bochum,2023,41323,Andreas Luthe,VfL Bochum,exact_name,100,,,False,False
+5262,Alexander Schwolow,Union Berlin,2024,93763,Alexander Schwolow,Heart of Midlothian FC,exact_name,100,,,False,False
+5263,Lukas Kübler,Freiburg,2025,93604,Lukas Kübler,SC Freiburg,exact_name,100,,,False,False
+5266,Vincenzo Grifo,Freiburg,2025,185077,Vincenzo Grifo,SC Freiburg,exact_name,100,,,False,False
+5270,Gerrit Holtmann,"Bochum, Darmstadt",2024,190289,Gerrit Holtmann,VfL Bochum,exact_name,100,,,False,False
+5283,Daniel Heuer Fernandes,Hamburger SV,2025,84993,Daniel Heuer Fernandes,Hamburger SV,exact_name,100,,,False,False
+5285,Marius Müller,Wolfsburg,2024,118161,Marius Müller,VfL Wolfsburg,exact_name,100,,,False,False
+5288,Gregor Kobel,Borussia Dortmund,2025,257814,Gregor Kobel,Borussia Dortmund,exact_name,100,,,False,False
+5292,Manuel Gulde,Freiburg,2023,45683,Manuel Gulde,SC Freiburg,exact_name,100,,,False,False
+5294,Salih Özcan,"Borussia Dortmund, Wolfsburg",2025,244940,Salih Özcan,Borussia Dortmund,exact_name,100,,,False,False
+5298,Arne Maier,Augsburg,2025,296397,Arne Maier,FC Augsburg,exact_name,100,,,False,False
+5306,Aaron Seydel,Darmstadt,2023,187499,Aaron Seydel,Aalborg BK,exact_name,100,,,False,False
+5328,Florian Müller,Freiburg,2024,284769,Florian Müller,SC Freiburg,exact_name,100,,,False,False
+5329,Stefan Posch,Mainz 05,2025,223974,Stefan Posch,Bologna Football Club 1909,exact_name,100,,,False,False
+5340,Marco Friedl,Werder Bremen,2025,156990,Marco Friedl,SV Werder Bremen,exact_name,100,,,False,False
+5344,Hauke Wahl,St. Pauli,2025,154147,Hauke Wahl,FC St. Pauli,exact_name,100,,,False,False
+5346,Jonas Meffert,Hamburger SV,2025,107574,Jonas Meffert,Hamburger SV,exact_name,100,,,False,False
+5347,Jonas Föhrenbach,FC Heidenheim,2025,192169,Jonas Föhrenbach,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+5355,Jacob Bruun Larsen,"Hoffenheim, VfB Stuttgart",2024,293281,Jacob Bruun Larsen,Burnley FC,exact_name,100,,,False,False
+5358,Lukas Klostermann,RasenBallsport Leipzig,2025,215599,Lukas Klostermann,RB Leipzig,exact_name,100,,,False,False
+5611,Martin Terrier,Bayer Leverkusen,2025,442891,Martin Terrier,Bayer 04 Leverkusen,exact_name,100,,,False,False
+5612,Anwar El Ghazi,Mainz 05,2023,183720,Anwar El Ghazi,1.FSV Mainz 05,exact_name,100,,,False,False
+5659,Nordi Mukiele,Bayer Leverkusen,2024,348026,Nordi Mukiele,Sunderland AFC,exact_name,100,,,False,False
+5680,Thomas Meunier,Borussia Dortmund,2023,100986,Thomas Meunier,LOSC Lille,exact_name,100,,,False,False
+5684,Arnaud Nordin,Mainz 05,2025,324811,Arnaud Nordin,Stade Rennais FC,exact_name,100,,,False,False
+5724,Irvin Cardona,Augsburg,2023,342226,Irvin Cardona,AS Saint-Étienne,exact_name,100,,,False,False
+5743,Randal Kolo Muani,Eintracht Frankfurt,2023,487969,Randal Kolo Muani,Tottenham Hotspur,exact_name,100,,,False,False
+5752,Alexis Claude Maurice,Augsburg,2025,384593,Alexis Claude-Maurice,FC Augsburg,exact_name,100,,,False,False
+5969,Jean-Luc Dompe,Hamburger SV,2025,291222,Jean-Luc Dompé,Hamburger SV,exact_name,100,,,False,False
+6007,Nicolas Cozza,Wolfsburg,2023,485965,Nicolas Cozza,FC Nantes,exact_name,100,,,False,False
+6081,Dennis Geiger,Hoffenheim,2024,251309,Dennis Geiger,Aberdeen FC,exact_name,100,,,False,False
+6082,Jiri Pavlenka,Werder Bremen,2023,260053,Jiri Pavlenka,Panthessalonikios Athlitikos Omilos Konstantinoupoliton,exact_name,100,,,False,False
+6084,Johannes Eggestein,St. Pauli,2024,251303,Johannes Eggestein,Austria Vienna,exact_name,100,,,False,False
+6087,Takuma Asano,Bochum,2023,245744,Takuma Asano,RCD Mallorca,exact_name,100,,,False,False
+6098,Niclas Füllkrug,"Borussia Dortmund, Werder Bremen",2023,75489,Niclas Füllkrug,West Ham United,exact_name,100,,,False,False
+6100,Felix Uduokhai,Augsburg,2023,278343,Felix Uduokhai,Beşiktaş Jimnastik Kulübü,exact_name,100,,,False,False
+6103,Dan-Axel Zagadou,VfB Stuttgart,2025,344598,Dan-Axel Zagadou,VfB Stuttgart,exact_name,100,,,False,False
+6109,Konrad Laimer,Bayern Munich,2025,223967,Konrad Laimer,Bayern Munich,exact_name,100,,,False,False
+6136,Mario Hermoso,Bayer Leverkusen,2024,281769,Mario Hermoso,Associazione Sportiva Roma,exact_name,100,,,False,False
+6142,Tim Kleindienst,"Borussia M.Gladbach, FC Heidenheim",2025,193033,Tim Kleindienst,Borussia Mönchengladbach,exact_name,100,,,False,False
+6144,Sébastien Haller,Borussia Dortmund,2023,181375,Sébastien Haller,Sanfrecce Hiroshima,exact_name,100,,,False,False
+6155,Robin Gosens,Union Berlin,2024,273132,Robin Gosens,ACF Fiorentina,exact_name,100,,,False,False
+6170,André Silva,"RasenBallsport Leipzig, Werder Bremen",2024,198008,André Silva,Elche CF,manual,100,,,False,False
+6190,Dawid Kownacki,Werder Bremen,2023,208167,Dawid Kownacki,SV Werder Bremen,exact_name,100,,,False,False
+6271,Ihlas Bebou,Hoffenheim,2025,237164,Ihlas Bebou,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+6273,Robin Koch,Eintracht Frankfurt,2025,328784,Robin Koch,Eintracht Frankfurt,exact_name,100,,,False,False
+6290,Alexander Meyer,Borussia Dortmund,2024,76158,Alexander Meyer,Borussia Dortmund,exact_name,100,,,False,False
+6292,Tomas Koubek,Augsburg,2023,146714,Tomas Koubek,FC Slovan Liberec,exact_name,100,,,False,False
+6312,Rogerio,Wolfsburg,2023,401527,Rogério,VfL Wolfsburg,exact_name,100,,,False,False
+6321,Moritz Nicolas,Borussia M.Gladbach,2025,284270,Moritz Nicolas,Borussia Mönchengladbach,exact_name,100,,,False,False
+6327,Kevin Akpoguma,Hoffenheim,2025,160241,Kevin Akpoguma,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+6345,Jadon Sancho,Borussia Dortmund,2023,401173,Jadon Sancho,Aston Villa,exact_name,100,,,False,False
+6348,Jann-Fiete Arp,Holstein Kiel,2024,343337,Fiete Arp,Odense Boldklub,fuzzy_high,100,,,False,False
+6351,Robin Hack,Borussia M.Gladbach,2025,284010,Robin Hack,Borussia Mönchengladbach,exact_name,100,,,False,False
+6357,Marco Richter,Mainz 05,2023,279009,Marco Richter,1.FSV Mainz 05,exact_name,100,,,False,False
+6380,Anthony Caci,Mainz 05,2025,453016,Anthony Caci,1.FSV Mainz 05,exact_name,100,,,False,False
+6403,Timo Hübers,FC Cologne,2025,236981,Timo Hübers,1.FC Köln,exact_name,100,,,False,False
+6411,Niklas Dorsch,"Augsburg, FC Heidenheim",2025,251302,Niklas Dorsch,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+6415,Nikolas Nartey,VfB Stuttgart,2025,400546,Nikolas Nartey,VfB Stuttgart,exact_name,100,,,False,False
+6436,Stanley N'Soki,"Hoffenheim, Union Berlin",2025,371141,Stanley Nsoki,1.FC Union Berlin,exact_name,100,,,False,False
+6445,Elvis Rexhbecaj,Augsburg,2025,280575,Elvis Rexhbecaj,FC Augsburg,exact_name,100,,,False,False
+6449,Chris Führich,VfB Stuttgart,2025,272278,Chris Führich,VfB Stuttgart,exact_name,100,,,False,False
+6475,Lucas Höler,Freiburg,2025,248999,Lucas Höler,SC Freiburg,exact_name,100,,,False,False
+6496,Ermedin Demirovic,"Augsburg, VfB Stuttgart",2025,335457,Ermedin Demirovic,VfB Stuttgart,exact_name,100,,,False,False
+6544,Lukas Nmecha,Wolfsburg,2024,314288,Lukas Nmecha,Leeds United,exact_name,100,,,False,False
+6595,Paul Jäckel,Union Berlin,2023,284248,Paul Jaeckel,1.FC Union Berlin,fuzzy_high,95,,,False,False
+6596,Finn Dahmen,Augsburg,2025,251299,Finn Dahmen,FC Augsburg,exact_name,100,,,False,False
+6626,Joshua Vagnoman,VfB Stuttgart,2025,448258,Josha Vagnoman,VfB Stuttgart,fuzzy_high,96,,,False,False
+6638,Linton Maina,FC Cologne,2025,335103,Linton Maina,1.FC Köln,exact_name,100,,,False,False
+6708,Bote Baku,"RasenBallsport Leipzig, Wolfsburg",2025,327251,Ridle Baku,RB Leipzig,manual,100,,,False,False
+6904,Ibrahima Sissoko,Bochum,2024,372712,Ibrahima Sissoko,FC Nantes,exact_name,100,,,False,False
+6905,Ludovic Ajorque,Mainz 05,2023,283994,Ludovic Ajorque,Stade Brestois 29,exact_name,100,,,False,False
+6974,Mattias Svanberg,Wolfsburg,2025,342405,Mattias Svanberg,VfL Wolfsburg,exact_name,100,,,False,False
+7024,Kasim Nuhu,Hoffenheim,2023,263801,Kasim Adams,Servette FC,manual,100,,,False,False
+7030,Fabian Bredlow,VfB Stuttgart,2023,187624,Fabian Bredlow,VfB Stuttgart,exact_name,100,,,False,False
+7040,Patrick Erras,Holstein Kiel,2024,193859,Patrick Erras,Holstein Kiel,exact_name,100,,,False,False
+7047,Mark Flekken,Bayer Leverkusen,2025,125714,Mark Flekken,Bayer 04 Leverkusen,exact_name,100,,,False,False
+7048,Frederik Rönnow,Union Berlin,2025,107775,Frederik Rönnow,1.FC Union Berlin,exact_name,100,,,False,False
+7051,Gonçalo Paciência,Bochum,2023,181547,Gonçalo Paciência,CD Santa Clara,exact_name,100,,,False,False
+7052,Wout Weghorst,Hoffenheim,2023,228645,Wout Weghorst,Ajax Amsterdam,exact_name,100,,,False,False
+7053,Pavao Pervan,Wolfsburg,2023,51977,Pavao Pervan,VfL Wolfsburg,exact_name,100,,,False,False
+7054,Steven Skrzybski,Holstein Kiel,2024,93827,Steven Skrzybski,Holstein Kiel,exact_name,100,,,False,False
+7058,Kevin Stöger,"Bochum, Borussia M.Gladbach",2025,106872,Kevin Stöger,Borussia Mönchengladbach,exact_name,100,,,False,False
+7065,Florian Neuhaus,Borussia M.Gladbach,2025,278332,Florian Neuhaus,Borussia Mönchengladbach,exact_name,100,,,False,False
+7075,Borna Sosa,VfB Stuttgart,2023,293194,Borna Sosa,Crystal Palace,exact_name,100,,,False,False
+7106,Philipp Mwene,Mainz 05,2025,127573,Phillipp Mwene,1.FSV Mainz 05,fuzzy_high,96,,,False,False
+7108,Jonathan Burkardt,"Eintracht Frankfurt, Mainz 05",2025,333647,Jonathan Burkardt,Eintracht Frankfurt,exact_name,100,,,False,False
+7109,Leandro Barreiro Martins,Mainz 05,2023,357233,Leandro Barreiro,SL Benfica,manual,100,,,False,False
+7164,Florent Muslija,Freiburg,2024,337036,Florent Muslija,Fortuna Düsseldorf,exact_name,100,,,False,False
+7197,Fredrik Jensen,Augsburg,2024,249157,Fredrik Jensen,Aris Thessalonikis,exact_name,100,,,False,False
+7264,Han-Noah Massengo,Augsburg,2025,536508,Han-Noah Massengo,FC Augsburg,exact_name,100,,,False,False
+7267,Woo-Yeong Jeong,"Union Berlin, VfB Stuttgart",2025,297583,Woo-yeong Jeong,1.FC Union Berlin,exact_name,100,,,False,False
+7320,Amos Pieper,Werder Bremen,2025,334221,Amos Pieper,SV Werder Bremen,exact_name,100,,,False,False
+7345,Alphonso Davies,Bayern Munich,2025,424204,Alphonso Davies,Bayern Munich,exact_name,100,,,False,False
+7366,Maximilian Wöber,"Borussia M.Gladbach, Werder Bremen",2025,263361,Maximilian Wöber,SV Werder Bremen,exact_name,100,,,False,False
+7376,Ozan Kabak,Hoffenheim,2025,361260,Ozan Kabak,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+7401,Keven Schlotterbeck,"Augsburg, Bochum",2025,413843,Keven Schlotterbeck,FC Augsburg,exact_name,100,,,False,False
+7410,Andras Schafer,Union Berlin,2025,454863,András Schäfer,1.FC Union Berlin,exact_name,100,,,False,False
+7422,Christoph Baumgartner,RasenBallsport Leipzig,2025,324278,Christoph Baumgartner,RB Leipzig,exact_name,100,,,False,False
+7482,Kouadio Kone,Borussia M.Gladbach,2023,624690,Manu Koné,Associazione Sportiva Roma,manual,100,,,False,False
+7485,Nico Schlotterbeck,Borussia Dortmund,2025,388198,Nico Schlotterbeck,Borussia Dortmund,exact_name,100,,,False,False
+7501,Amadou Haidara,RasenBallsport Leipzig,2024,402008,Amadou Haidara,RB Leipzig,exact_name,100,,,False,False
+7511,Sacha Boey,Bayern Munich,2025,475413,Sacha Boey,Bayern Munich,exact_name,100,,,False,False
+7524,Tuta,Eintracht Frankfurt,2024,546213,Tuta,Eintracht Frankfurt,exact_name,100,,,False,False
+7551,Mohamed Simakan,RasenBallsport Leipzig,2024,666234,Mohamed Simakan,Al-Nassr Football Club,exact_name,100,,,False,False
+7562,Eric Junior Dina Ebimbe,Eintracht Frankfurt,2024,536482,Junior Dina Ebimbe,Stade Brestois 29,fuzzy_high,100,,,False,False
+7612,Nathan N'Goumou Minpol,Borussia M.Gladbach,2024,629588,Nathan Ngoumou,Borussia Mönchengladbach,fuzzy_high,100,,,False,False
+7632,Ivan Ordets,Bochum,2024,118850,Ivan Ordets,VfL Bochum,exact_name,100,,,False,False
+7719,Nathanael Mbuku,Augsburg,2023,557614,Nathanaël Mbuku,Montpellier HSC,exact_name,100,,,False,False
+7742,Valentin Gendrey,Hoffenheim,2025,569387,Valentin Gendrey,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+7743,Pereira Lage,St. Pauli,2025,424072,Mathias Pereira Lage,FC St. Pauli,fuzzy_high,100,,,False,False
+7749,Rayan Philippe,Hamburger SV,2025,694507,Rayan Philippe,Hamburger SV,exact_name,100,,,False,False
+7783,Xaver Schlager,RasenBallsport Leipzig,2025,223979,Xaver Schlager,RB Leipzig,exact_name,100,,,False,False
+7791,Sebastiaan Bornauw,Wolfsburg,2024,338629,Sebastiaan Bornauw,Leeds United,exact_name,100,,,False,False
+7793,Matthias Bader,Darmstadt,2023,237162,Matthias Bader,SV Darmstadt 98,exact_name,100,,,False,False
+7796,Klaus Gjasula,Darmstadt,2023,57598,Klaus Gjasula,SV Darmstadt 98,exact_name,100,,,False,False
+7798,Christopher Antwi-Adjei,Bochum,2023,289182,Christopher Antwi-Adjei,VfL Bochum,exact_name,100,,,False,False
+7799,Sven Michel,Augsburg,2023,186988,Sven Michel,FC Augsburg,exact_name,100,,,False,False
+7807,Luca Kilian,FC Cologne,2023,384553,Luca Kilian,1.FC Köln,exact_name,100,,,False,False
+7809,Mads Pedersen,Augsburg,2025,288429,Mads Pedersen,FC Augsburg,exact_name,100,,,False,False
+7810,Ruben Vargas,Augsburg,2024,345886,Rubén Vargas,Sevilla FC,exact_name,100,,,False,False
+7815,Christian Groß,Werder Bremen,2023,58396,Christian Groß,SV Werder Bremen,exact_name,100,,,False,False
+7831,Stefan Lainer,Borussia M.Gladbach,2024,85791,Stefan Lainer,Fußballclub Red Bull Salzburg,exact_name,100,,,False,False
+7867,Robert Skov,"Hoffenheim, Union Berlin",2025,270393,Robert Skov,1.FC Union Berlin,exact_name,100,,,False,False
+7868,Diadie Samassékou,Hoffenheim,2024,315604,Diadié Samassékou,Houston Dynamo,exact_name,100,,,False,False
+7875,Christopher Trimmel,Union Berlin,2025,75921,Christopher Trimmel,1.FC Union Berlin,exact_name,100,,,False,False
+7876,Christopher Lenz,"Eintracht Frankfurt, RasenBallsport Leipzig",2023,159844,Christopher Lenz,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+7877,Robert Andrich,Bayer Leverkusen,2025,159088,Robert Andrich,Bayer 04 Leverkusen,exact_name,100,,,False,False
+7879,Marius Bülter,"FC Cologne, Hoffenheim",2025,116088,Marius Bülter,1.FC Köln,exact_name,100,,,False,False
+7881,Sebastian Polter,Darmstadt,2023,60957,Sebastian Polter,FK Partizan Belgrade,exact_name,100,,,False,False
+7882,Sheraldo Becker,"Mainz 05, Union Berlin",2025,188888,Sheraldo Becker,CA Osasuna,exact_name,100,,,False,False
+7900,Sargis Adamyan,FC Cologne,2023,125614,Sargis Adamyan,1.FC Köln,exact_name,100,,,False,False
+7902,Matthijs de Ligt,Bayern Munich,2023,326031,Matthijs de Ligt,Manchester United,exact_name,100,,,False,False
+7912,Eljif Elmas,RasenBallsport Leipzig,2024,400489,Eljif Elmas,SSC Napoli,exact_name,100,,,False,False
+7934,Andreas Skov Olsen,Wolfsburg,2025,432982,Andreas Skov Olsen,Rangers FC,exact_name,100,,,False,False
+7937,Julian Chabot,"FC Cologne, VfB Stuttgart",2025,303219,Jeff Chabot,VfB Stuttgart,manual,100,,,False,False
+7940,Denis Vavro,Wolfsburg,2025,239962,Denis Vavro,VfL Wolfsburg,exact_name,100,,,False,False
+7990,Christoph Zimmermann,Darmstadt,2023,77812,Christoph Zimmermann,SV Darmstadt 98,exact_name,100,,,False,False
+7997,Julian Ryerson,Borussia Dortmund,2025,370789,Julian Ryerson,Borussia Dortmund,exact_name,100,,,False,False
+8000,Ilia Gruev,Werder Bremen,2023,381753,Ilia Gruev,Leeds United,exact_name,100,,,False,False
+8017,Alex Kral,Union Berlin,2025,337333,Alex Král,1.FC Union Berlin,exact_name,100,,,False,False
+8056,Arnaud Kalimuendo Muinga,Eintracht Frankfurt,2025,585959,Arnaud Kalimuendo,Eintracht Frankfurt,fuzzy_high,100,,,False,False
+8065,Iago,Augsburg,2023,520468,Iago,Esporte Clube Bahia,exact_name,100,,,False,False
+8070,Mateu Morey,Borussia Dortmund,2023,388513,Mateu Morey,RCD Mallorca,exact_name,100,,,False,False
+8092,Tom Krauß,"Bochum, FC Cologne, Mainz 05",2025,405687,Tom Krauß,1.FC Köln,exact_name,100,,,False,False
+8109,Niels Nkounkou,Eintracht Frankfurt,2024,591193,Niels Nkounkou,Torino FC,exact_name,100,,,False,False
+8116,Ayman Azhil,Borussia Dortmund,2024,452068,Ayman Azhil,Borussia Dortmund,exact_name,100,,,False,False
+8117,Nick Woltemade,"VfB Stuttgart, Werder Bremen",2025,455661,Nick Woltemade,Newcastle United,exact_name,100,,,False,False
+8137,Maximilian Beier,"Borussia Dortmund, Hoffenheim",2025,578392,Maximilian Beier,Borussia Dortmund,exact_name,100,,,False,False
+8148,Timo Becker,Holstein Kiel,2024,282349,Timo Becker,Holstein Kiel,exact_name,100,,,False,False
+8191,Giovanni Reyna,"Borussia Dortmund, Borussia M.Gladbach",2025,504215,Giovanni Reyna,Borussia Dortmund,exact_name,100,,,False,False
+8205,Jan Thielmann,FC Cologne,2025,472249,Jan Thielmann,1.FC Köln,exact_name,100,,,False,False
+8206,Yannik Keitel,"Augsburg, Freiburg, VfB Stuttgart",2025,342039,Yannik Keitel,FC Augsburg,exact_name,100,,,False,False
+8211,Amine Adli,Bayer Leverkusen,2024,532776,Amine Adli,AFC Bournemouth,exact_name,100,,,False,False
+8292,Dani Olmo,RasenBallsport Leipzig,2023,293385,Dani Olmo,FC Barcelona,exact_name,100,,,False,False
+8294,El Bilal Touré,VfB Stuttgart,2024,649016,El Bilal Touré,Beşiktaş Jimnastik Kulübü,exact_name,100,,,False,False
+8317,Edmond Tapsoba,Bayer Leverkusen,2025,564545,Edmond Tapsoba,Bayer 04 Leverkusen,exact_name,100,,,False,False
+8325,Exequiel Palacios,Bayer Leverkusen,2025,401578,Exequiel Palacios,Bayer 04 Leverkusen,exact_name,100,,,False,False
+8392,Julian Justvan,"Darmstadt, Hoffenheim",2023,324861,Julian Justvan,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+8393,Omar Marmoush,Eintracht Frankfurt,2024,445939,Omar Marmoush,Manchester City,exact_name,100,,,False,False
+8396,Jessic Ngankam,"Eintracht Frankfurt, Mainz 05",2025,448177,Jessic Ngankam,Wolfsberger AC,exact_name,100,,,False,False
+8397,Florian Wirtz,Bayer Leverkusen,2024,598577,Florian Wirtz,Liverpool FC,exact_name,100,,,False,False
+8401,Luca Netz,Borussia M.Gladbach,2025,524285,Luca Netz,Borussia Mönchengladbach,exact_name,100,,,False,False
+8405,Immanuel Pherai,Hamburger SV,2025,412935,Immanuel Pherai,Hamburger SV,exact_name,100,,,False,False
+8407,Tim Lemperle,Hoffenheim,2025,553285,Tim Lemperle,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+8418,Jamal Musiala,Bayern Munich,2025,580195,Jamal Musiala,Bayern Munich,exact_name,100,,,False,False
+8456,Nathan Tella,Bayer Leverkusen,2025,340322,Nathan Tella,Bayer 04 Leverkusen,exact_name,100,,,False,False
+8643,Chrislain Matsima,Augsburg,2025,569383,Chrislain Matsima,FC Augsburg,exact_name,100,,,False,False
+8645,Enzo Millot,VfB Stuttgart,2024,569366,Enzo Millot,Al-Ahli Saudi Football Club,exact_name,100,,,False,False
+8648,Fraser Hornby,Darmstadt,2023,388160,Fraser Hornby,SV Darmstadt 98,exact_name,100,,,False,False
+8665,Loic Bade,Bayer Leverkusen,2025,730581,Loïc Badé,Bayer 04 Leverkusen,exact_name,100,,,False,False
+8678,Jonas Omlin,Borussia M.Gladbach,2024,247915,Jonas Omlin,Bayer 04 Leverkusen,exact_name,100,,,False,False
+8700,Xavi Simons,RasenBallsport Leipzig,2025,566931,Xavi Simons,RB Leipzig,exact_name,100,,,False,False
+8778,Fabio Silva,Borussia Dortmund,2025,505653,Fábio Silva,Borussia Dortmund,exact_name,100,,,False,False
+8791,Ritsu Doan,"Eintracht Frankfurt, Freiburg",2025,358504,Ritsu Doan,Eintracht Frankfurt,exact_name,100,,,False,False
+8803,Robert Gumny,Augsburg,2024,353826,Robert Gumny,Lech Poznan,exact_name,100,,,False,False
+8804,Felix Agu,Werder Bremen,2025,393512,Felix Agu,SV Werder Bremen,exact_name,100,,,False,False
+8806,Roberto Massimo,VfB Stuttgart,2023,431561,Roberto Massimo,Górnik Zabrze,exact_name,100,,,False,False
+8807,Silas Wamangituka,"Mainz 05, VfB Stuttgart",2025,612826,Silas,1.FSV Mainz 05,manual,100,,,False,False
+8812,Sasa Kalajdzic,Eintracht Frankfurt,2023,369567,Sasa Kalajdzic,LASK,exact_name,100,,,False,False
+8814,Carlo Boukhalfa,St. Pauli,2024,329373,Carlo Boukhalfa,FC St. Gallen 1879,exact_name,100,,,False,False
+8821,Donny van de Beek,Eintracht Frankfurt,2023,288255,Donny van de Beek,Girona FC,exact_name,100,,,False,False
+8826,Rocco Reitz,Borussia M.Gladbach,2025,467434,Rocco Reitz,Borussia Mönchengladbach,exact_name,100,,,False,False
+8846,Paul Nebel,Mainz 05,2025,503160,Paul Nebel,1.FSV Mainz 05,exact_name,100,,,False,False
+8853,Maxence Lacroix,Wolfsburg,2023,434224,Maxence Lacroix,Crystal Palace,exact_name,100,,,False,False
+8854,Tim Siersleben,FC Heidenheim,2025,337092,Tim Siersleben,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+8869,Ragnar Ache,FC Cologne,2025,416380,Ragnar Ache,1.FC Köln,exact_name,100,,,False,False
+8878,Atakan Karazor,VfB Stuttgart,2025,232320,Atakan Karazor,VfB Stuttgart,exact_name,100,,,False,False
+8965,Vladimir Coufal,Hoffenheim,2025,157672,Vladimír Coufal,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+8973,Lorenz Assignon,VfB Stuttgart,2025,711969,Lorenz Assignon,VfB Stuttgart,exact_name,100,,,False,False
+8974,Jens Petter Hauge,Eintracht Frankfurt,2023,422355,Jens Petter Hauge,Fotballklubben Bodø/Glimt,exact_name,100,,,False,False
+8987,Lilian Egloff,VfB Stuttgart,2023,472243,Lilian Egloff,VfB Stuttgart,exact_name,100,,,False,False
+8989,Ansgar Knauff,Eintracht Frankfurt,2025,429874,Ansgar Knauff,Eintracht Frankfurt,exact_name,100,,,False,False
+8995,Hugo Ekitike,Eintracht Frankfurt,2024,709726,Hugo Ekitiké,Liverpool FC,exact_name,100,,,False,False
+9015,Cenk Özkacar,FC Cologne,2025,615350,Cenk Özkacar,1.FC Köln,exact_name,100,,,False,False
+9053,Eric Martel,FC Cologne,2025,597000,Eric Martel,1.FC Köln,exact_name,100,,,False,False
+9062,Armin Gigovic,Holstein Kiel,2024,651269,Armin Gigovic,BSC Young Boys,exact_name,100,,,False,False
+9069,Romano Schmid,Werder Bremen,2025,346853,Romano Schmid,SV Werder Bremen,exact_name,100,,,False,False
+9070,Luca Philipp,Hoffenheim,2024,432671,Luca Philipp,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+9076,Philipp Förster,Bochum,2023,179635,Philipp Förster,VfL Bochum,exact_name,100,,,False,False
+9133,Youssoufa Moukoko,Borussia Dortmund,2023,467720,Youssoufa Moukoko,FC Copenhagen,exact_name,100,,,False,False
+9178,Merveille Papela,Mainz 05,2023,405689,Merveille Papela,1.FSV Mainz 05,exact_name,100,,,False,False
+9182,Sepe Elye Wahi,Eintracht Frankfurt,2025,659542,Elye Wahi,OGC Nice,fuzzy_high,100,,,False,False
+9201,Eren Sami Dinkci,"FC Heidenheim, Freiburg",2025,645774,Eren Dinkçi,SC Freiburg,fuzzy_high,100,,,False,False
+9202,Felix Nmecha,Borussia Dortmund,2025,406640,Felix Nmecha,Borussia Dortmund,exact_name,100,,,False,False
+9227,Steffen Tigges,FC Cologne,2023,296879,Steffen Tigges,1.FC Köln,exact_name,100,,,False,False
+9233,Joakim Maehle,Wolfsburg,2025,369674,Joakim Maehle,VfL Wolfsburg,exact_name,100,,,False,False
+9242,Max Geschwill,Holstein Kiel,2024,471890,Max Geschwill,Holstein Kiel,exact_name,100,,,False,False
+9270,Kiliann Sildillia,Freiburg,2024,548348,Kiliann Sildillia,PSV Eindhoven,exact_name,100,,,False,False
+9326,Robert Glatzel,Hamburger SV,2025,196139,Robert Glatzel,Hamburger SV,exact_name,100,,,False,False
+9328,Jeremie Frimpong,Bayer Leverkusen,2024,484547,Jeremie Frimpong,Liverpool FC,exact_name,100,,,False,False
+9350,Armindo Sieb,Mainz 05,2025,569033,Armindo Sieb,1.FSV Mainz 05,exact_name,100,,,False,False
+9352,Masaya Okugawa,Augsburg,2023,307052,Masaya Okugawa,Kyoto Purple Sanga,exact_name,100,,,False,False
+9356,Carney Chukwuemeka,Borussia Dortmund,2025,659459,Carney Chukwuemeka,Borussia Dortmund,exact_name,100,,,False,False
+9458,Josip Stanisic,"Bayer Leverkusen, Bayern Munich",2025,483046,Josip Stanisic,Bayern Munich,exact_name,100,,,False,False
+9491,Warmed Omari,Hamburger SV,2025,711996,Warmed Omari,Hamburger SV,exact_name,100,,,False,False
+9501,Fabio Carvalho,RasenBallsport Leipzig,2023,559263,Fábio Carvalho,Brentford FC,exact_name,100,,,False,False
+9511,Castello Lukeba,RasenBallsport Leipzig,2025,618472,Castello Lukeba,RB Leipzig,exact_name,100,,,False,False
+9537,William Mikelbrencis,Hamburger SV,2025,743500,William Mikelbrencis,Hamburger SV,exact_name,100,,,False,False
+9612,Myron Boadu,Bochum,2024,412932,Myron Boadu,PSV Eindhoven,exact_name,100,,,False,False
+9619,Issa Kabore,Werder Bremen,2024,649452,Issa Kaboré,Manchester City,exact_name,100,,,False,False
+9629,El Chadaille Bitshiabu,RasenBallsport Leipzig,2025,787912,El Chadaille Bitshiabu,RB Leipzig,exact_name,100,,,False,False
+9674,Joe Scally,Borussia M.Gladbach,2025,504153,Joe Scally,Borussia Mönchengladbach,exact_name,100,,,False,False
+9681,Frank Onyeka,Augsburg,2024,421637,Frank Onyeka,Brentford FC,exact_name,100,,,False,False
+9685,Mads Roerslev,Wolfsburg,2024,391005,Mads Roerslev,Brentford FC,exact_name,100,,,False,False
+9689,Albert Sambi Lokonga,Hamburger SV,2025,381967,Albert Sambi Lokonga,Hamburger SV,exact_name,100,,,False,False
+9692,Karl Hein,Werder Bremen,2025,493513,Karl Hein,SV Werder Bremen,exact_name,100,,,False,False
+9702,Manuel Riemann,Bochum,2023,40792,Manuel Riemann,VfL Bochum,exact_name,100,,,False,False
+9703,Maxim Leitsch,Mainz 05,2025,334207,Maxim Leitsch,1.FSV Mainz 05,exact_name,100,,,False,False
+9705,Anthony Losilla,Bochum,2024,111266,Anthony Losilla,VfL Bochum,exact_name,100,,,False,False
+9709,Erhan Masovic,Bochum,2024,343959,Erhan Masovic,VfL Bochum,exact_name,100,,,False,False
+9711,Patrick Osterhage,"Bochum, Freiburg",2025,443331,Patrick Osterhage,SC Freiburg,exact_name,100,,,False,False
+9712,Kevin Behrens,"Union Berlin, Wolfsburg",2024,117432,Kevin Behrens,FC Lugano,exact_name,100,,,False,False
+9713,Tymoteusz Puchacz,Holstein Kiel,2024,361575,Tymoteusz Puchacz,Holstein Kiel,exact_name,100,,,False,False
+9714,Odilon Kossounou,Bayer Leverkusen,2023,644771,Odilon Kossounou,Atalanta BC,exact_name,100,,,False,False
+9715,Hiroki Ito,"Bayern Munich, VfB Stuttgart",2025,353892,Hiroki Ito,Bayern Munich,exact_name,100,,,False,False
+9716,Maximilian Bauer,Augsburg,2024,388363,Maximilian Bauer,FC Augsburg,exact_name,100,,,False,False
+9718,Jamie Leweling,VfB Stuttgart,2025,518505,Jamie Leweling,VfB Stuttgart,exact_name,100,,,False,False
+9724,David Raum,RasenBallsport Leipzig,2025,318204,David Raum,RB Leipzig,exact_name,100,,,False,False
+9725,Angelo Stiller,"Hoffenheim, VfB Stuttgart",2025,443710,Angelo Stiller,VfB Stuttgart,exact_name,100,,,False,False
+9730,Patrick Wimmer,Wolfsburg,2025,533295,Patrick Wimmer,VfL Wolfsburg,exact_name,100,,,False,False
+9731,Guilherme Ramos,Hamburger SV,2025,340521,Gui Ramos,Hamburger SV,manual,100,,,False,False
+9732,Noah Weißhaupt,"Freiburg, St. Pauli",2024,392163,Noah Weißhaupt,Legia Warszawa,exact_name,100,,,False,False
+9737,Scott Banks,St. Pauli,2024,596821,Scott Banks,FC St. Pauli,exact_name,100,,,False,False
+9745,Dimitris Giannoulis,Augsburg,2025,295630,Dimitrios Giannoulis,FC Augsburg,fuzzy_high,97,,,False,False
+9749,Donyell Malen,Borussia Dortmund,2024,326029,Donyell Malen,Associazione Sportiva Roma,exact_name,100,,,False,False
+9750,Antonios Papadopoulos,Borussia Dortmund,2023,482573,Antonios Papadopoulos,FC Lugano,exact_name,100,,,False,False
+9752,Jesper Lindstrom,"Eintracht Frankfurt, Wolfsburg",2025,513245,Jesper Lindstrøm,VfL Wolfsburg,exact_name,100,,,False,False
+9753,Diant Ramaj,FC Heidenheim,2025,448705,Diant Ramaj,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+9766,Ismaël Gharbi,Augsburg,2025,810096,Ismaël Gharbi,FC Augsburg,exact_name,100,,,False,False
+9776,Taichi Hara,St. Pauli,2025,495752,Taichi Hara,FC St. Pauli,exact_name,100,,,False,False
+9780,Mathys Tel,Bayern Munich,2024,801734,Mathys Tel,Tottenham Hotspur,exact_name,100,,,False,False
+9783,Jae-Sung Lee,Mainz 05,2025,314398,Jae-sung Lee,1.FSV Mainz 05,exact_name,100,,,False,False
+9786,Ben Bobzien,Mainz 05,2025,658116,Ben Bobzien,1.FSV Mainz 05,manual,100,,,False,False
+9797,Dejan Ljubicic,FC Cologne,2023,287188,Dejan Ljubicic,GNK Dinamo Zagreb,exact_name,100,,,False,False
+9860,Malik Tillman,Bayer Leverkusen,2025,467437,Malik Tillman,Bayer 04 Leverkusen,exact_name,100,,,False,False
+9861,Jonas Urbig,Bayern Munich,2025,607720,Jonas Urbig,Bayern Munich,exact_name,100,,,False,False
+9910,Anton Stach,"Hoffenheim, Mainz 05",2024,344069,Anton Stach,Leeds United,exact_name,100,,,False,False
+9911,Piero Hincapié,Bayer Leverkusen,2025,659813,Piero Hincapié,Arsenal FC,exact_name,100,,,False,False
+9916,Finley Stevens,St. Pauli,2025,587019,Fin Stevens,FC St. Pauli,fuzzy+club,88,,,False,True
+9931,Lovro Majer,Wolfsburg,2025,387106,Lovro Majer,VfL Wolfsburg,exact_name,100,,,False,False
+9935,Aster Vranckx,Wolfsburg,2024,503881,Aster Vranckx,US Sassuolo,exact_name,100,,,False,False
+9943,Moritz Jenz,"Mainz 05, Wolfsburg",2025,460245,Moritz Jenz,VfL Wolfsburg,exact_name,100,,,False,False
+9948,Michael Olise,Bayern Munich,2025,566723,Michael Olise,Bayern Munich,exact_name,100,,,False,False
+9986,Kristijan Jakic,"Augsburg, Eintracht Frankfurt",2025,374954,Kristijan Jakic,FC Augsburg,exact_name,100,,,False,False
+9999,Arthur Theate,Eintracht Frankfurt,2025,368891,Arthur Theate,Eintracht Frankfurt,exact_name,100,,,False,False
+10003,David Nemeth,St. Pauli,2024,451906,David Nemeth,FC St. Pauli,exact_name,100,,,False,False
+10048,Nicolas Jackson,Bayern Munich,2025,776890,Nicolas Jackson,Bayern Munich,exact_name,100,,,False,False
+10071,Lennard Maloney,"FC Heidenheim, Mainz 05",2025,392710,Lennard Maloney,1.FSV Mainz 05,exact_name,100,,,False,False
+10105,Matej Maglica,Darmstadt,2023,433388,Matej Maglica,SV Darmstadt 98,exact_name,100,,,False,False
+10113,Fisnik Asllani,Hoffenheim,2025,524290,Fisnik Asllani,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+10143,Bryan Zaragoza,Bayern Munich,2023,713644,Bryan Zaragoza,Associazione Sportiva Roma,exact_name,100,,,False,False
+10157,Mathias Olesen,FC Cologne,2023,490581,Mathias Olesen,Grazer AK 1902,exact_name,100,,,False,False
+10160,Noah Atubolu,Freiburg,2025,526845,Noah Atubolu,SC Freiburg,exact_name,100,,,False,False
+10187,Jarell Quansah,Bayer Leverkusen,2025,632349,Jarell Quansah,Bayer 04 Leverkusen,exact_name,100,,,False,False
+10237,Leo Østigard,Hoffenheim,2024,367284,Leo Østigård,Genoa CFC,exact_name,100,,,False,False
+10245,Paul Wanner,FC Heidenheim,2024,900909,Paul Wanner,PSV Eindhoven,exact_name,100,,,False,False
+10248,Arijon Ibrahimovic,"Bayern Munich, FC Heidenheim",2025,744728,Arijon Ibrahimovic,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+10288,Anton Kade,Augsburg,2025,654234,Anton Kade,FC Augsburg,exact_name,100,,,False,False
+10289,Tom Bischof,"Bayern Munich, Hoffenheim",2025,822959,Tom Bischof,Bayern Munich,exact_name,100,,,False,False
+10300,Jeanuël Belocian,"Bayer Leverkusen, Wolfsburg",2025,919515,Jeanuël Belocian,Bayer 04 Leverkusen,exact_name,100,,,False,False
+10367,Tiago Tomás,"VfB Stuttgart, Wolfsburg",2025,616344,Tiago Tomás,VfB Stuttgart,exact_name,100,,,False,False
+10394,Jonas Wind,Wolfsburg,2025,391004,Jonas Wind,VfL Wolfsburg,exact_name,100,,,False,False
+10395,Kevin Paredes,Wolfsburg,2025,711517,Kevin Paredes,VfL Wolfsburg,exact_name,100,,,False,False
+10408,Luis Díaz,Bayern Munich,2025,480692,Luis Díaz,Bayern Munich,exact_name+club,100,,,False,False
+10423,Lasse Rieß,Mainz 05,2025,490609,Lasse Rieß,1.FSV Mainz 05,exact_name,100,,,False,False
+10427,Bambasé Conté,Hoffenheim,2023,574193,Bambasé Conté,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+10474,Robert Wagner,St. Pauli,2024,690429,Robert Wagner,FC St. Pauli,exact_name,100,,,False,False
+10493,Magnus Knudsen,Holstein Kiel,2024,651735,Magnus Knudsen,Aarhus GF,exact_name,100,,,False,False
+10497,Yannick Engelhardt,Borussia M.Gladbach,2025,405670,Yannik Engelhardt,Borussia Mönchengladbach,fuzzy_high,97,,,False,False
+10498,Kenneth Schmidt,Freiburg,2023,527276,Kenneth Schmidt,SC Freiburg,exact_name,100,,,False,False
+10542,Jamie Bynoe-Gittens,Borussia Dortmund,2024,670882,Jamie Gittens,Chelsea FC,fuzzy_high,100,,,False,False
+10550,Tom Rothe,Union Berlin,2025,798043,Tom Rothe,1.FC Union Berlin,exact_name,100,,,False,False
+10558,Gabriel Vidovic,"Bayern Munich, Mainz 05",2024,604327,Gabriel Vidovic,GNK Dinamo Zagreb,exact_name,100,,,False,False
+10585,Justin Njinmah,Werder Bremen,2025,596153,Justin Njinmah,SV Werder Bremen,exact_name,100,,,False,False
+10595,Umut Tohumcu,Hoffenheim,2025,569031,Umut Tohumcu,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+10695,Faride Alidou,FC Cologne,2023,456492,Faride Alidou,Hellas Verona,exact_name,100,,,False,False
+10696,Noussair Mazraoui,Bayern Munich,2023,340456,Noussair Mazraoui,Manchester United,exact_name,100,,,False,False
+10697,Ryan Gravenberch,Bayern Munich,2023,478573,Ryan Gravenberch,Liverpool FC,exact_name,100,,,False,False
+10715,João Palhinha,Bayern Munich,2024,257455,João Palhinha,Tottenham Hotspur,exact_name,100,,,False,False
+10721,Sepp van den Berg,Mainz 05,2023,541231,Sepp van den Berg,Brentford FC,exact_name,100,,,False,False
+10724,Diogo Leite,Union Berlin,2025,357156,Diogo Leite,1.FC Union Berlin,exact_name,100,,,False,False
+10725,Danilho Doekhi,Union Berlin,2025,387047,Danilho Doekhi,1.FC Union Berlin,exact_name,100,,,False,False
+10727,Ko Itakura,Borussia M.Gladbach,2024,355816,Ko Itakura,Ajax Amsterdam,exact_name,100,,,False,False
+10728,Oscar Fraulo,Borussia M.Gladbach,2025,610428,Oscar Fraulo,Borussia Mönchengladbach,exact_name,100,,,False,False
+10729,Yvandro Borges Sanches,Borussia M.Gladbach,2023,586659,Yvandro Borges Sanches,Heracles Almelo,exact_name,100,,,False,False
+10730,Muhammed Damar,Hoffenheim,2025,789898,Muhammed Damar,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+10731,Finn Becker,Hoffenheim,2024,334999,Finn Becker,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+10732,Jakub Kaminski,"FC Cologne, Wolfsburg",2025,407098,Jakub Kamiński,1.FC Köln,exact_name,100,,,False,False
+10733,Bartol Franjic,Darmstadt,2023,370998,Bartol Franjic,GNK Dinamo Zagreb,exact_name,100,,,False,False
+10734,Jens Stage,Werder Bremen,2025,289835,Jens Stage,SV Werder Bremen,exact_name,100,,,False,False
+10736,Philipp Hofmann,Bochum,2024,119037,Philipp Hofmann,VfL Bochum,exact_name,100,,,False,False
+10750,Rasmus Kristensen,Eintracht Frankfurt,2025,369684,Rasmus Nissen Kristensen,Eintracht Frankfurt,fuzzy_high,100,,,False,False
+10751,Brenden Aaronson,Union Berlin,2023,393323,Brenden Aaronson,Leeds United,exact_name,100,,,False,False
+10771,Ben Seghir,Bayer Leverkusen,2025,810895,Eliesse Ben Seghir,Bayer 04 Leverkusen,fuzzy_high,100,,,False,False
+10772,Karim Adeyemi,Borussia Dortmund,2025,496094,Karim Adeyemi,Borussia Dortmund,exact_name,100,,,False,False
+10774,Adam Hlozek,"Bayer Leverkusen, Hoffenheim",2025,552057,Adam Hlozek,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+10789,Anthony Rouault,VfB Stuttgart,2024,690799,Anthony Rouault,Stade Rennais FC,exact_name,100,,,False,False
+10792,Farès Chaïbi,Eintracht Frankfurt,2025,855015,Farès Chaïbi,Eintracht Frankfurt,exact_name,100,,,False,False
+10804,Deniz Undav,VfB Stuttgart,2025,339314,Deniz Undav,VfB Stuttgart,exact_name,100,,,False,False
+10830,Jean Négoce,Eintracht Frankfurt,2025,939964,Jean-Mattéo Bahoya,Eintracht Frankfurt,manual,100,,,False,False
+10832,Loïs Openda,RasenBallsport Leipzig,2025,368887,Loïs Openda,Juventus FC,exact_name,100,,,False,False
+10838,Luca Pfeiffer,Darmstadt,2023,232463,Luca Pfeiffer,SV Darmstadt 98,exact_name,100,,,False,False
+10848,Florian Dietz,FC Cologne,2023,283871,Florian Dietz,Sportclub Rheindorf Altach,exact_name,100,,,False,False
+10860,Derry Scherhant,Freiburg,2025,820957,Derry Scherhant,SC Freiburg,exact_name,100,,,False,False
+10861,Hrvoje Smolcic,Eintracht Frankfurt,2023,571299,Hrvoje Smolcic,Kocaelispor,exact_name,100,,,False,False
+10862,Tim Oermann,"Bayer Leverkusen, Bochum",2025,696164,Tim Oermann,Sportklub Puntigamer Sturm Graz,exact_name,100,,,False,False
+10863,Aaron Zehnter,Wolfsburg,2025,730484,Aaron Zehnter,VfL Wolfsburg,exact_name,100,,,False,False
+10872,Vinicius Souza,Wolfsburg,2025,663581,Vini Souza,VfL Wolfsburg,fuzzy+club,83,,,False,True
+10926,Tim Skarke,"Darmstadt, Union Berlin",2025,287920,Tim Skarke,1.FC Union Berlin,exact_name,100,,,False,False
+10946,Yan Couto,Borussia Dortmund,2025,627228,Yan Couto,Borussia Dortmund,exact_name,100,,,False,False
+10986,Kim Min-Jae,Bayern Munich,2025,503482,Min-jae Kim,Bayern Munich,fuzzy_high,100,,,False,False
+11007,Fábio Vieira,Hamburger SV,2025,537598,Fábio Vieira,Hamburger SV,exact_name,100,,,False,False
+11031,Kilian Fischer,Wolfsburg,2025,435796,Kilian Fischer,VfL Wolfsburg,exact_name,100,,,False,False
+11062,Badredine Bouanani,VfB Stuttgart,2025,707242,Badredine Bouanani,VfB Stuttgart,exact_name,100,,,False,False
+11069,Matej Kovár,Bayer Leverkusen,2024,550829,Matej Kovar,PSV Eindhoven,exact_name,100,,,False,False
+11073,Fabio Chiarodia,Borussia M.Gladbach,2025,724104,Fabio Chiarodia,Borussia Mönchengladbach,exact_name,100,,,False,False
+11074,Denis Huseinbasic,FC Cologne,2025,678479,Denis Huseinbasic,1.FC Köln,exact_name,100,,,False,False
+11092,Mërgim Berisha,"Augsburg, Hoffenheim",2024,307924,Mergim Berisha,FC Augsburg,exact_name,100,,,False,False
+11143,Nelson Weiper,Mainz 05,2025,796213,Nelson Weiper,1.FSV Mainz 05,exact_name,100,,,False,False
+11157,Sael Kumbedi,Wolfsburg,2025,951579,Saël Kumbedi,Olympique Lyon,exact_name,100,,,False,False
+11227,Dzenan Pejcinovic,Wolfsburg,2025,819636,Dzenan Pejcinovic,VfL Wolfsburg,exact_name,100,,,False,False
+11236,Aljoscha Kemlein,Union Berlin,2025,692737,Aljoscha Kemlein,1.FC Union Berlin,exact_name,100,,,False,False
+11295,David Datro Fofana,Union Berlin,2023,787232,David Datro Fofana,RC Strasbourg Alsace,exact_name,100,,,False,False
+11309,Andreas Hanche-Olsen,Mainz 05,2025,370683,Andreas Hanche-Olsen,1.FSV Mainz 05,exact_name,100,,,False,False
+11310,Brajan Gruda,"Mainz 05, RasenBallsport Leipzig",2025,700106,Brajan Gruda,RB Leipzig,exact_name,100,,,False,False
+11311,Aurélio Buta,Eintracht Frankfurt,2025,258039,Aurélio Buta,FC Copenhagen,exact_name,100,,,False,False
+11314,Keke Maximilian Topp,Werder Bremen,2025,701757,Keke Topp,SV Werder Bremen,fuzzy_high,100,,,False,False
+11319,Justin Diehl,"FC Cologne, VfB Stuttgart",2024,720162,Justin Diehl,VfB Stuttgart,exact_name,100,,,False,False
+11323,Arne Engels,Augsburg,2024,565435,Arne Engels,Celtic FC,exact_name,100,,,False,False
+11324,Dion Beljo,Augsburg,2023,618350,Dion Beljo,GNK Dinamo Zagreb,exact_name,100,,,False,False
+11331,Merlin Röhl,Freiburg,2025,608832,Merlin Röhl,Everton FC,exact_name,100,,,False,False
+11333,Josip Juranovic,Union Berlin,2025,362977,Josip Juranovic,1.FC Union Berlin,exact_name,100,,,False,False
+11336,Moritz Broschinski,Bochum,2024,406973,Moritz Broschinski,FC Basel 1893,exact_name,100,,,False,False
+11350,Amin Sarr,Wolfsburg,2023,748382,Amin Sarr,Hellas Verona,exact_name,100,,,False,False
+11354,Yuito Suzuki,Freiburg,2025,668606,Yuito Suzuki,SC Freiburg,exact_name,100,,,False,False
+11355,Noah Mbamba-Muanda,Bayer Leverkusen,2023,743395,Noah Mbamba,FCV Dender EH,fuzzy_high,100,,,False,False
+11410,Paxten Aaronson,Eintracht Frankfurt,2023,795738,Paxten Aaronson,Colorado Rapids,exact_name,100,,,False,False
+11411,Damion Downs,"FC Cologne, Hamburger SV",2025,820241,Damion Downs,Hamburger SV,exact_name,100,,,False,False
+11484,Ibrahim Maza,Bayer Leverkusen,2025,905011,Ibrahim Maza,Bayer 04 Leverkusen,exact_name,100,,,False,False
+11536,David Odogu,Wolfsburg,2024,897423,David Odogu,AC Milan,exact_name,100,,,False,False
+11547,Aleksandar Pavlovic,Bayern Munich,2025,792380,Aleksandar Pavlovic,Bayern Munich,exact_name,100,,,False,False
+11585,Julien Duranville,Borussia Dortmund,2024,819215,Julien Duranville,Borussia Dortmund,exact_name,100,,,False,False
+11604,Mert Kömür,Augsburg,2025,777005,Mert Kömür,FC Augsburg,exact_name,100,,,False,False
+11699,Ameen Al Dakhil,VfB Stuttgart,2025,620598,Ameen Al-Dakhil,VfB Stuttgart,exact_name,100,,,False,False
+11749,Siebe Van der Heyden,St. Pauli,2024,400131,Siebe Van der Heyden,KAA Gent,exact_name,100,,,False,False
+11762,Morgan Guilavogui,St. Pauli,2024,691786,Morgan Guilavogui,Real Salt Lake,exact_name,100,,,False,False
+11807,Ian Maatsen,Borussia Dortmund,2023,485585,Ian Maatsen,Aston Villa,exact_name,100,,,False,False
+11835,Senne Lynen,Werder Bremen,2025,338668,Senne Lynen,SV Werder Bremen,exact_name,100,,,False,False
+11836,Leon Opitz,Werder Bremen,2023,825073,Leon Opitz,SV Werder Bremen,exact_name,100,,,False,False
+11838,Frans Krätzig,"Bayern Munich, FC Heidenheim, VfB Stuttgart",2024,604320,Frans Krätzig,Fußballclub Red Bull Salzburg,exact_name,100,,,False,False
+11840,Jovan Milosevic,"VfB Stuttgart, Werder Bremen",2025,943795,Jovan Milosevic,SV Werder Bremen,exact_name,100,,,False,False
+11841,Maximilian Wittek,Bochum,2024,196793,Maximilian Wittek,VfL Bochum,exact_name,100,,,False,False
+11842,Lukas Daschner,Bochum,2024,334213,Lukas Daschner,FC St. Gallen 1879,exact_name,100,,,False,False
+11843,Noah Loosli,Bochum,2023,265209,Noah Loosli,VfL Bochum,exact_name,100,,,False,False
+11844,Tim Breithaupt,Augsburg,2024,569457,Tim Breithaupt,FC Augsburg,exact_name,100,,,False,False
+11845,Phillip Tietz,"Augsburg, Mainz 05",2025,288340,Phillip Tietz,FC Augsburg,exact_name,100,,,False,False
+11846,Tomás Cvancara,Borussia M.Gladbach,2024,544148,Tomas Cvancara,Celtic FC,exact_name,100,,,False,False
+11847,Grant-Leon Ranos,Borussia M.Gladbach,2025,574201,Grant-Leon Ranos,Borussia Mönchengladbach,exact_name,100,,,False,False
+11848,Attila Szalai,"Freiburg, Hoffenheim",2023,263380,Attila Szalai,Kasimpasa,exact_name,100,,,False,False
+11849,Maximilian Breunig,"FC Heidenheim, Freiburg",2024,584254,Maximilian Breunig,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+11850,Cédric Zesiger,"Augsburg, Wolfsburg",2025,382478,Cédric Zesiger,FC Augsburg,exact_name,100,,,False,False
+11851,Václav Cerny,Wolfsburg,2025,242063,Vaclav Cerny,Beşiktaş Jimnastik Kulübü,exact_name,100,,,False,False
+11852,Kevin Müller,FC Heidenheim,2024,43824,Kevin Müller,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+11853,Patrick Mainka,FC Heidenheim,2025,133731,Patrick Mainka,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+11854,Florian Pick,FC Heidenheim,2023,191359,Florian Pick,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+11855,Adrian Beck,FC Heidenheim,2025,273669,Adrian Beck,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+11856,Marvin Pieringer,FC Heidenheim,2025,471055,Marvin Pieringer,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+11857,Nikola Dovedan,FC Heidenheim,2023,120189,Nikola Dovedan,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+11858,Denis Thomalla,FC Heidenheim,2024,94030,Denis Thomalla,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+11859,Omar Traoré,FC Heidenheim,2025,388294,Omar Traoré,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+11860,Kevin Sessa,FC Heidenheim,2023,448028,Kevin Sessa,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+11861,Stefan Schimmer,FC Heidenheim,2025,394033,Stefan Schimmer,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+11862,Norman Theuerkauf,FC Heidenheim,2024,31599,Norman Theuerkauf,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+11864,Benedikt Gimber,FC Heidenheim,2025,227084,Benedikt Gimber,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+11865,Jan Schöppner,FC Heidenheim,2025,581357,Jan Schöppner,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+11866,Álex Grimaldo,Bayer Leverkusen,2025,193082,Alejandro Grimaldo,Bayer 04 Leverkusen,fuzzy+club,77,,,False,True
+11867,Victor Boniface,"Bayer Leverkusen, Werder Bremen",2025,656681,Victor Boniface,SV Werder Bremen,exact_name,100,,,False,False
+11868,Arthur,Bayer Leverkusen,2025,977464,Arthur,Bayer 04 Leverkusen,exact_name,100,,,False,False
+11869,Gustavo Puerta,Bayer Leverkusen,2023,936981,Gustavo Puerta,,exact_name,100,,,False,False
+11871,Nicolas Seiwald,RasenBallsport Leipzig,2025,404950,Nicolas Seiwald,RB Leipzig,exact_name,100,,,False,False
+11892,Leart Paqarada,"FC Cologne, FC Heidenheim",2025,107219,Leart Paçarada,1. Fußballclub Heidenheim 1846,fuzzy_high,92,,,False,False
+11893,Rasmus Carstensen,FC Cologne,2023,542697,Rasmus Carstensen,Aarhus GF,exact_name,100,,,False,False
+11894,Max Finkgrafe,"FC Cologne, RasenBallsport Leipzig",2025,810649,Max Finkgräfe,RB Leipzig,exact_name,100,,,False,False
+11895,Jacob Christensen,FC Cologne,2023,515017,Jacob Christensen,Molde Fotballklubb,exact_name,100,,,False,False
+11908,David Mamutovic,Mainz 05,2023,361508,David Mamutovic,1.FSV Mainz 05,exact_name,100,,,False,False
+11910,William Pacho,Eintracht Frankfurt,2023,661171,Willian Pacho,Paris Saint-Germain,manual,100,,,False,False
+11911,Hugo Larsson,Eintracht Frankfurt,2025,931838,Hugo Larsson,Eintracht Frankfurt,exact_name,100,,,False,False
+11912,Marcel Schuhen,Darmstadt,2023,93651,Marcel Schuhen,SV Darmstadt 98,exact_name,100,,,False,False
+11913,Christoph Klarer,Darmstadt,2023,346849,Christoph Klarer,SV Darmstadt 98,exact_name,100,,,False,False
+11914,Emir Karic,Darmstadt,2023,286596,Emir Karic,Sportklub Puntigamer Sturm Graz,exact_name,100,,,False,False
+11915,Fabian Nürnberger,Darmstadt,2023,349433,Fabian Nürnberger,SV Darmstadt 98,exact_name,100,,,False,False
+11916,Marvin Mehlem,Darmstadt,2023,237226,Marvin Mehlem,SV Darmstadt 98,exact_name,100,,,False,False
+11917,Mathias Honsak,"Darmstadt, FC Heidenheim",2025,283497,Mathias Honsak,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+11918,Oscar Vilhelmsson,Darmstadt,2023,673071,Oscar Vilhelmsson,SV Darmstadt 98,exact_name,100,,,False,False
+11919,Fabian Schnellhardt,Darmstadt,2023,94148,Fabian Schnellhardt,SV Darmstadt 98,exact_name,100,,,False,False
+11920,Braydon Manu,Darmstadt,2023,231590,Braydon Manu,PEC Zwolle,exact_name,100,,,False,False
+11921,Filip Stojilkovic,Darmstadt,2023,464195,Filip Stojilkovic,Cracovia,exact_name,100,,,False,False
+11923,Jannik Müller,Darmstadt,2023,119286,Jannik Müller,SV Darmstadt 98,exact_name,100,,,False,False
+11924,Clemens Riedel,Darmstadt,2023,692070,Clemens Riedel,RCD Espanyol Barcelona,exact_name,100,,,False,False
+11925,Thomas Isherwood,Darmstadt,2023,322075,Thomas Isherwood,Idrottsföreningen Elfsborg,exact_name,100,,,False,False
+11974,Benjamin Sesko,RasenBallsport Leipzig,2024,627442,Benjamin Sesko,Manchester United,exact_name,100,,,False,False
+11975,Leonidas Stergiou,"FC Heidenheim, VfB Stuttgart",2025,507345,Leonidas Stergiou,VfB Stuttgart,exact_name,100,,,False,False
+11981,Benedict Hollerbach,"Mainz 05, Union Berlin",2025,453870,Benedict Hollerbach,1.FSV Mainz 05,exact_name,100,,,False,False
+11982,Jan-Niklas Beste,"FC Heidenheim, Freiburg",2025,342967,Niklas Beste,SC Freiburg,fuzzy_high,100,,,False,False
+11983,Matús Bero,Bochum,2024,204047,Matus Bero,VfL Bochum,exact_name,100,,,False,False
+11991,Lukas Ullrich,Borussia M.Gladbach,2025,787151,Lukas Ullrich,Borussia Mönchengladbach,exact_name,100,,,False,False
+12013,Skelly Alvero,Werder Bremen,2025,855134,Skelly Alvero,SV Werder Bremen,exact_name,100,,,False,False
+12023,Thomas Keller,FC Heidenheim,2025,485747,Thomas Keller,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+12028,Olivier Deman,Werder Bremen,2025,621802,Olivier Deman,SV Werder Bremen,exact_name,100,,,False,False
+12029,Daniel Batz,Mainz 05,2025,90317,Daniel Batz,1.FSV Mainz 05,exact_name,100,,,False,False
+12038,Fabian Rieder,"Augsburg, VfB Stuttgart",2025,507341,Fabian Rieder,Stade Rennais FC,exact_name,100,,,False,False
+12042,Daniel Peretz,Bayern Munich,2024,468539,Daniel Peretz,Hamburger SV,exact_name,100,,,False,False
+12052,Aliou Balde,Bochum,2024,666977,Aliou Baldé,FC St. Gallen 1879,exact_name,100,,,False,False
+12053,Mikkel Kaufmann,"FC Heidenheim, Union Berlin",2025,545332,Mikkel Kaufmann,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+12067,Luca Raimund,VfB Stuttgart,2023,907489,Luca Raimund,VfB Stuttgart,exact_name,100,,,False,False
+12069,Junior Adamu,Freiburg,2025,452477,Junior Adamu,SC Freiburg,exact_name,100,,,False,False
+12070,Jordy Makengo,Freiburg,2025,815078,Jordy Makengo,SC Freiburg,exact_name,100,,,False,False
+12072,Patric Pfeiffer,Augsburg,2023,391742,Patric Pfeiffer,BSC Young Boys,exact_name,100,,,False,False
+12075,Kauã Santos,Eintracht Frankfurt,2025,997861,Kauã Santos,Eintracht Frankfurt,exact_name,100,,,False,False
+12090,Andreas Müller,Darmstadt,2023,438315,Andreas Müller,SV Darmstadt 98,exact_name,100,,,False,False
+12099,Frank Ronstadt,Darmstadt,2023,270027,Frank Ronstadt,SV Darmstadt 98,exact_name,100,,,False,False
+12107,Nacho Ferri,Eintracht Frankfurt,2023,867357,Nacho Ferri,KVC Westerlo,exact_name,100,,,False,False
+12108,Fabian Rüdlin,Freiburg,2023,230818,Fabian Rüdlin,SC Freiburg,exact_name,100,,,False,False
+12134,Moritz-Broni Kwarteng,Bochum,2024,316575,Moritz-Broni Kwarteng,VfL Bochum,exact_name,100,,,False,False
+12226,Marcus Müller,Mainz 05,2023,698523,Marcus Müller,1.FSV Mainz 05,exact_name,100,,,False,False
+12232,Kofi Amoako,Wolfsburg,2023,814950,Kofi Amoako,VfL Wolfsburg,exact_name,100,,,False,False
+12249,Fabio Torsiello,Darmstadt,2023,917015,Fabio Torsiello,SV Darmstadt 98,exact_name,100,,,False,False
+12250,Elias Baum,Eintracht Frankfurt,2025,744857,Elias Baum,Eintracht Frankfurt,exact_name,100,,,False,False
+12254,Hendry Blank,Borussia Dortmund,2023,804831,Hendry Blank,Fußballclub Red Bull Salzburg,exact_name,100,,,False,False
+12266,Samuel Bamba,"Bochum, Borussia Dortmund",2024,684318,Samuel Bamba,VfL Bochum,exact_name,100,,,False,False
+12277,Samuele Di Benedetto,VfB Stuttgart,2023,826064,Samuele Di Benedetto,VfB Stuttgart,exact_name,100,,,False,False
+12308,Lovro Zvonarek,Bayern Munich,2023,892973,Lovro Zvonarek,Grasshopper Club Zurich,exact_name,100,,,False,False
+12314,Yannick Eduardo,Hoffenheim,2025,930998,Yannick Eduardo,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+12348,Ole Pohlmann,Borussia Dortmund,2023,405690,Ole Pohlmann,Rio Ave FC,exact_name,100,,,False,False
+12360,Julián Malatini,Werder Bremen,2025,830108,Julián Malatini,SV Werder Bremen,exact_name,100,,,False,False
+12364,Chris Bedia,Union Berlin,2023,294791,Chris Bedia,BSC Young Boys,exact_name,100,,,False,False
+12367,Gift Orban,Hoffenheim,2024,1018259,Gift Orban,Hellas Verona,exact_name,100,,,False,False
+12370,Nuha Jatta,RasenBallsport Leipzig,2023,974561,Nuha Jatta,RB Leipzig,exact_name,100,,,False,False
+12371,Adam Aznou,Bayern Munich,2024,938146,Adam Aznou,Everton FC,exact_name,100,,,False,False
+12372,David Jurásek,Hoffenheim,2024,500054,David Jurásek,SK Slavia Prague,exact_name,100,,,False,False
+12373,Shio Fukuda,Borussia M.Gladbach,2024,1073997,Shio Fukuda,Borussia Mönchengladbach,exact_name,100,,,False,False
+12392,Arthur Vermeeren,RasenBallsport Leipzig,2024,926694,Arthur Vermeeren,Olympique Marseille,exact_name,100,,,False,False
+12399,Kjell-Arik Wätjen,Borussia Dortmund,2024,884810,Kjell Wätjen,Borussia Dortmund,fuzzy_high,100,,,False,False
+12406,Pep Biel,Augsburg,2023,263804,Pep Biel,Charlotte Football Club,exact_name,100,,,False,False
+12407,Anrie Chase,VfB Stuttgart,2024,948537,Anrie Chase,Fußballclub Red Bull Salzburg,exact_name,100,,,False,False
+12418,Rodrigo Ribeiro,Augsburg,2025,726701,Rodrigo Ribeiro,Sporting CP,manual,100,,,False,False
+12421,Andrej Ilic,Union Berlin,2025,583699,Andrej Ilic,1.FC Union Berlin,exact_name+club,100,,,False,False
+12424,Yorbe Vertessen,Union Berlin,2024,409517,Yorbe Vertessen,Fußballclub Red Bull Salzburg,exact_name,100,,,False,False
+12430,Nnamdi Collins,Eintracht Frankfurt,2025,684315,Nnamdi Collins,Eintracht Frankfurt,exact_name,100,,,False,False
+12431,Isak Hansen-Aaröen,Werder Bremen,2025,670116,Isak Hansen-Aarøen,SV Werder Bremen,exact_name,100,,,False,False
+12432,Christian Kühlwetter,FC Heidenheim,2023,184204,Christian Kühlwetter,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+12469,Tim Drexler,Hoffenheim,2024,822958,Tim Drexler,Fußballclub Red Bull Salzburg,exact_name,100,,,False,False
+12470,Max Moerstedt,Hoffenheim,2025,923595,Max Moerstedt,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+12494,Frank Feller,FC Heidenheim,2025,806948,Frank Feller,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+12547,Joel Imasuen,Werder Bremen,2023,797563,Joel Imasuen,SV Werder Bremen,exact_name,100,,,False,False
+12569,Marko Mladenovic,Eintracht Frankfurt,2023,922413,Marko Mladenovic,FK Vojvodina Novi Sad,exact_name,100,,,False,False
+12599,Asaf Arania,Darmstadt,2023,917014,Asaf Arania,SV Darmstadt 98,exact_name,100,,,False,False
+12619,Matteo Vinlöf,Bayern Munich,2023,920283,Matteo Pérez Vinlöf,GNK Dinamo Zagreb,fuzzy_high,100,,,False,False
+12620,Jonathan Asp Jensen,Bayern Munich,2023,856274,Jonathan Asp Jensen,Grasshopper Club Zurich,exact_name,100,,,False,False
+12626,Max Rosenfelder,Freiburg,2025,599419,Max Rosenfelder,SC Freiburg,exact_name,100,,,False,False
+12627,Mahmut Kücüksahin,Augsburg,2023,730486,Mahmut Kücüksahin,FC Augsburg,exact_name,100,,,False,False
+12628,Jonathan Norbye,RasenBallsport Leipzig,2023,1006916,Jonathan Norbye,Fredrikstad Fotballklubb,exact_name,100,,,False,False
+12629,Bennit Bröger,Wolfsburg,2023,897479,Bennit Bröger,VfL Wolfsburg,exact_name,100,,,False,False
+12761,Yukinari Sugawara,Werder Bremen,2025,405385,Yukinari Sugawara,SV Werder Bremen,exact_name,100,,,False,False
+12775,Kosta Nedeljkovic,RasenBallsport Leipzig,2025,848682,Kosta Nedeljkovic,RB Leipzig,exact_name,100,,,False,False
+12880,Albert Grønbæk,Hamburger SV,2025,503866,Albert Grønbaek,Hamburger SV,exact_name,100,,,False,False
+12904,Samuel Mbangula,Werder Bremen,2025,654991,Samuel Mbangula,SV Werder Bremen,exact_name,100,,,False,False
+12915,Philipp Sander,Borussia M.Gladbach,2025,388409,Philipp Sander,Borussia Mönchengladbach,exact_name,100,,,False,False
+12918,Kaishu Sano,Mainz 05,2025,643574,Kaishu Sano,1.FSV Mainz 05,exact_name,100,,,False,False
+12919,Nikolas Veratschnig,Mainz 05,2025,601143,Nikolas Veratschnig,1.FSV Mainz 05,exact_name,100,,,False,False
+12920,Leopold Querfeld,Union Berlin,2025,597432,Leopold Querfeld,1.FC Union Berlin,exact_name,100,,,False,False
+12921,Nediljko Labrovic,Augsburg,2024,610190,Nediljko Labrovic,FC Augsburg,exact_name,100,,,False,False
+12922,Samuel Essende,Augsburg,2025,395522,Samuel Essende,BSC Young Boys,exact_name,100,,,False,False
+12923,Yusuf Kabadayi,Augsburg,2024,604359,Yusuf Kabadayi,Gaziantep FK,exact_name,100,,,False,False
+12924,Marco Grüll,Werder Bremen,2025,391766,Marco Grüll,SV Werder Bremen,exact_name,100,,,False,False
+12925,Mio Backhaus,Werder Bremen,2025,620295,Mio Backhaus,SV Werder Bremen,exact_name,100,,,False,False
+12926,Bruno Ogbus,Freiburg,2025,863759,Bruno Ogbus,SC Freiburg,exact_name,100,,,False,False
+12927,Ramon Hendriks,VfB Stuttgart,2025,436064,Ramon Hendriks,VfB Stuttgart,exact_name,100,,,False,False
+12928,Alexander Prass,Hoffenheim,2025,434116,Alexander Prass,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+12930,Florian Micheler,Hoffenheim,2024,808664,Florian Micheler,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+12931,Timon Weiner,Holstein Kiel,2024,296428,Timon Weiner,Holstein Kiel,exact_name,100,,,False,False
+12932,Marco Komenda,Holstein Kiel,2024,335631,Marco Komenda,Holstein Kiel,exact_name,100,,,False,False
+12933,Marko Ivezic,Holstein Kiel,2024,706024,Marko Ivezic,Holstein Kiel,exact_name,100,,,False,False
+12934,Shuto Machino,"Borussia M.Gladbach, Holstein Kiel",2025,550580,Shuto Machino,Borussia Mönchengladbach,exact_name,100,,,False,False
+12935,Benedikt Pichler,Holstein Kiel,2024,331362,Benedikt Pichler,Holstein Kiel,exact_name,100,,,False,False
+12936,Alexander Bernhardsson,Holstein Kiel,2024,633454,Alexander Bernhardsson,Holstein Kiel,exact_name,100,,,False,False
+12937,Nicolai Remberg,"Hamburger SV, Holstein Kiel",2025,592534,Nicolai Remberg,Hamburger SV,exact_name,100,,,False,False
+12938,Andu Kelati,Holstein Kiel,2024,719694,Andu Kelati,Holstein Kiel,exact_name,100,,,False,False
+12939,Lasse Rosenboom,Holstein Kiel,2024,512352,Lasse Rosenboom,Holstein Kiel,exact_name,100,,,False,False
+12940,Thomas Dähne,Holstein Kiel,2024,115979,Thomas Dähne,Holstein Kiel,exact_name,100,,,False,False
+12941,Antonio Nusa,RasenBallsport Leipzig,2025,894914,Antonio Nusa,RB Leipzig,exact_name,100,,,False,False
+12942,Maarten Vandevoordt,RasenBallsport Leipzig,2025,486046,Maarten Vandevoordt,RB Leipzig,exact_name,100,,,False,False
+12943,Viggo Gebel,RasenBallsport Leipzig,2024,1074526,Viggo Gebel,RB Leipzig,exact_name,100,,,False,False
+12944,Jakov Medic,Bochum,2024,488755,Jakov Medic,Ajax Amsterdam,exact_name,100,,,False,False
+12945,Mats Pannewig,Bochum,2024,796221,Mats Pannewig,VfL Bochum,exact_name,100,,,False,False
+12952,Oscar Højlund,Eintracht Frankfurt,2025,846310,Oscar Højlund,Eintracht Frankfurt,exact_name,100,,,False,False
+12953,Igor Matanovic,"Eintracht Frankfurt, Freiburg",2025,605268,Igor Matanovic,SC Freiburg,exact_name,100,,,False,False
+12954,Can Uzun,Eintracht Frankfurt,2025,816585,Can Uzun,Eintracht Frankfurt,exact_name,100,,,False,False
+12955,Aurèle Amenda,Eintracht Frankfurt,2025,635645,Aurèle Amenda,Eintracht Frankfurt,exact_name,100,,,False,False
+12964,Kamil Grabara,Wolfsburg,2025,346551,Kamil Grabara,VfL Wolfsburg,exact_name,100,,,False,False
+12965,Bence Dárdai,Wolfsburg,2025,789252,Bence Dárdai,VfL Wolfsburg,exact_name,100,,,False,False
+12973,Nikola Vasilj,St. Pauli,2025,248454,Nikola Vasilj,FC St. Pauli,exact_name,100,,,False,False
+12974,Karol Mets,St. Pauli,2025,139304,Karol Mets,FC St. Pauli,exact_name,100,,,False,False
+12975,Eric Smith,St. Pauli,2025,292534,Eric Smith,FC St. Pauli,exact_name,100,,,False,False
+12976,Philipp Treu,"Freiburg, St. Pauli",2025,335993,Philipp Treu,SC Freiburg,exact_name,100,,,False,False
+12977,Lars Ritzka,St. Pauli,2025,333903,Lars Ritzka,FC St. Pauli,exact_name,100,,,False,False
+12978,Jackson Irvine,St. Pauli,2025,192557,Jackson Irvine,FC St. Pauli,exact_name,100,,,False,False
+12979,Connor Metcalfe,St. Pauli,2025,522223,Connor Metcalfe,FC St. Pauli,exact_name,100,,,False,False
+12980,Elias Saad,"Augsburg, St. Pauli",2025,526466,Elias Saad,FC Augsburg,exact_name,100,,,False,False
+12981,Manolis Saliakas,St. Pauli,2025,242661,Manolis Saliakas,FC St. Pauli,exact_name,100,,,False,False
+12982,Oladapo Afolayan,St. Pauli,2025,487850,Oladapo Afolayan,FC St. Pauli,exact_name,100,,,False,False
+12983,Danel Sinani,St. Pauli,2025,346499,Danel Sinani,FC St. Pauli,exact_name,100,,,False,False
+12984,Adam Dzwigala,St. Pauli,2025,236966,Adam Dzwigala,FC St. Pauli,exact_name,100,,,False,False
+12985,Ben Voll,St. Pauli,2024,453742,Ben Voll,FC St. Pauli,exact_name,100,,,False,False
+12986,Léo Scienza,FC Heidenheim,2025,804219,Léo Scienza,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+12987,Luca Kerber,FC Heidenheim,2025,809498,Luca Kerber,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+12988,Sirlord Conteh,FC Heidenheim,2025,307183,Sirlord Conteh,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+13008,Andreas Albers,St. Pauli,2024,88647,Andreas Albers,FC St. Pauli,exact_name,100,,,False,False
+13012,Robin Hranác,Hoffenheim,2025,620217,Robin Hranac,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+13013,Haris Tabakovic,"Borussia M.Gladbach, Hoffenheim",2025,203123,Haris Tabakovic,Borussia Mönchengladbach,exact_name,100,,,False,False
+13014,Carl Johansson,Holstein Kiel,2024,225043,Carl Johansson,Holstein Kiel,exact_name+club,100,,,False,False
+13016,Hong Hyun-Seok,Mainz 05,2024,562948,Hyun-seok Hong,KAA Gent,fuzzy_high,100,,,False,False
+13017,Filippo Mané,Borussia Dortmund,2025,883007,Filippo Mane,Borussia Dortmund,exact_name,100,,,False,False
+13018,Dani de Wit,Bochum,2024,340459,Dani de Wit,FC Utrecht,exact_name,100,,,False,False
+13020,Bilal El Khannouss,VfB Stuttgart,2025,654982,Bilal El Khannouss,VfB Stuttgart,exact_name,100,,,False,False
+13040,Henri Koudossou,Augsburg,2024,515624,Henri Koudossou,FC Augsburg,exact_name,100,,,False,False
+13056,Almugera Kabar,Borussia Dortmund,2025,884820,Almugera Kabar,Borussia Dortmund,exact_name,100,,,False,False
+13062,Mohammed Amoura,Wolfsburg,2025,746910,Mohamed Amoura,VfL Wolfsburg,fuzzy_high,96,,,False,False
+13063,Konstantinos Koulierakis,Wolfsburg,2025,669380,Konstantinos Koulierakis,VfL Wolfsburg,exact_name,100,,,False,False
+13064,Lutsharel Geertruida,RasenBallsport Leipzig,2024,420210,Lutsharel Geertruida,RB Leipzig,exact_name,100,,,False,False
+13065,Koji Miyoshi,Bochum,2024,295060,Koji Miyoshi,VfL Bochum,exact_name,100,,,False,False
+13074,Dominik Javorcek,Holstein Kiel,2024,610608,Dominik Javorcek,SK Slavia Prague,exact_name,100,,,False,False
+13075,Phil Harres,Holstein Kiel,2024,606119,Phil Harres,Holstein Kiel,exact_name,100,,,False,False
+13078,Chema Andres,VfB Stuttgart,2025,948279,Chema Andrés,VfB Stuttgart,exact_name,100,,,False,False
+13093,Derrick Köhn,"Union Berlin, Werder Bremen",2025,391780,Derrick Köhn,1.FC Union Berlin,exact_name,100,,,False,False
+13101,Arthur Chaves,"Augsburg, Hoffenheim",2025,875332,Arthur Chaves,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+13102,Johan Manzambi,Freiburg,2025,927353,Johan Manzambi,SC Freiburg,exact_name,100,,,False,False
+13122,Nathaniel Brown,Eintracht Frankfurt,2025,691892,Nathaniel Brown,Eintracht Frankfurt,exact_name,100,,,False,False
+13131,Cole Campbell,"Borussia Dortmund, Hoffenheim",2025,866579,Cole Campbell,Borussia Dortmund,exact_name,100,,,False,False
+13143,Yannik Lührs,Borussia Dortmund,2024,627356,Yannik Lührs,Borussia Dortmund,exact_name,100,,,False,False
+13149,Noahkai Banks,Augsburg,2025,923945,Noahkai Banks,FC Augsburg,exact_name,100,,,False,False
+13184,Erik Ahlstrand,St. Pauli,2024,501049,Erik Ahlstrand,Heracles Almelo,exact_name,100,,,False,False
+13185,Jahmai Simpson-Pusey,FC Cologne,2025,942497,Jahmai Simpson-Pusey,1.FC Köln,exact_name,100,,,False,False
+13191,Assan Ouédraogo,RasenBallsport Leipzig,2025,897424,Assan Ouédraogo,RB Leipzig,exact_name,100,,,False,False
+13215,Axel Tape,Bayer Leverkusen,2025,1077670,Axel Tape,Bayer 04 Leverkusen,exact_name,100,,,False,False
+13217,Jarzinho Malanga,VfB Stuttgart,2024,1031774,Jarzinho Malanga,VfB Stuttgart,exact_name,100,,,False,False
+13240,Faik Sakar,RasenBallsport Leipzig,2024,1132292,Faik Sakar,RB Leipzig,exact_name,100,,,False,False
+13241,Maurides,St. Pauli,2024,227511,Maurides,Radomiak Radom,exact_name,100,,,False,False
+13262,Jonah Kusi-Asare,Bayern Munich,2025,1069512,Jonah Kusi-Asare,Fulham FC,exact_name,100,,,False,False
+13275,Noah Pesch,Borussia M.Gladbach,2024,696028,Noah Pesch,Borussia Mönchengladbach,exact_name,100,,,False,False
+13284,Paul Hennrich,Hoffenheim,2024,810108,Paul Hennrich,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+13289,David Mokwa,Hoffenheim,2024,974894,David Mokwa,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+13291,Patrice Covic,Werder Bremen,2025,1114155,Patrice Covic,SV Werder Bremen,exact_name,100,,,False,False
+13292,Carl Klaus,Union Berlin,2025,161057,Carl Klaus,1.FC Union Berlin,exact_name,100,,,False,False
+13322,Erencan Yardimci,Hoffenheim,2024,618898,Erencan Yardımcı,Sportklub Puntigamer Sturm Graz,exact_name,100,,,False,False
+13323,Budu Zivzivadze,FC Heidenheim,2025,187097,Budu Zivzivadze,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+13324,David Zec,Holstein Kiel,2024,469709,David Zec,Holstein Kiel,exact_name,100,,,False,False
+13325,James Sands,St. Pauli,2025,393321,James Sands,New York City Football Club,exact_name,100,,,False,False
+13326,Abdoulie Ceesay,St. Pauli,2025,1280281,Abdoulie Ceesay,FC St. Pauli,exact_name,100,,,False,False
+13352,John Tolkin,Holstein Kiel,2024,683812,John Tolkin,Holstein Kiel,exact_name,100,,,False,False
+13406,David Preu,Union Berlin,2024,745075,David Preu,1.FC Union Berlin,exact_name,100,,,False,False
+13414,Hennes Behrens,"FC Heidenheim, Hoffenheim",2025,829838,Hennes Behrens,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+13416,Luka Djuric,Hoffenheim,2025,685484,Luka Duric,TSG 1899 Hoffenheim,fuzzy_high,95,,,False,False
+13421,Wisdom Mike,Bayern Munich,2025,1084539,Wisdom Mike,Bayern Munich,exact_name,100,,,False,False
+13422,Mick Schmetgens,Werder Bremen,2025,1045986,Mick Schmetgens,SV Werder Bremen,exact_name,100,,,False,False
+13424,Daniel Svensson,Borussia Dortmund,2025,579287,Daniel Svensson,Borussia Dortmund,exact_name,100,,,False,False
+13425,Luca Jaquez,VfB Stuttgart,2025,539798,Luca Jaquez,VfB Stuttgart,exact_name,100,,,False,False
+13426,Finn Jeltsch,VfB Stuttgart,2025,924117,Finn Jeltsch,VfB Stuttgart,exact_name,100,,,False,False
+13427,Bazoumana Touré,Hoffenheim,2025,1067904,Bazoumana Touré,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+13428,Marin Ljubicic,Union Berlin,2025,838236,Marin Ljubicic,1.FC Union Berlin,exact_name,100,,,False,False
+13429,Julian Niehues,FC Heidenheim,2025,530173,Julian Niehues,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+13442,Tidiam Gomis,RasenBallsport Leipzig,2025,955448,Tidiam Gomis,RB Leipzig,exact_name,100,,,False,False
+13460,Aaron Anselmino,Borussia Dortmund,2025,1145504,Aarón Anselmino,Borussia Dortmund,exact_name,100,,,False,False
+13461,Giorgos Masouras,Bochum,2024,329517,Georgios Masouras,Al-Khaleej Club (Saihat),manual,100,,,False,False
+13470,Ivan Nekic,Holstein Kiel,2024,464333,Ivan Nekic,NK Varazdin,exact_name,100,,,False,False
+13496,Karim Coulibaly,Werder Bremen,2025,1084638,Karim Coulibaly,SV Werder Bremen,exact_name,100,,,False,False
+13497,Tiago Pereira Cardoso,Borussia M.Gladbach,2024,926301,Tiago Pereira Cardoso,Borussia Mönchengladbach,exact_name,100,,,False,False
+13505,Alejo Sarco,"Bayer Leverkusen, Borussia M.Gladbach",2025,1000675,Alejo Sarco,Bayer 04 Leverkusen,exact_name,100,,,False,False
+13561,Yan Diomande,RasenBallsport Leipzig,2025,1390649,Yan Diomande,RB Leipzig,exact_name,100,,,False,False
+13573,Lennart Karl,Bayern Munich,2025,1075147,Lennart Karl,Bayern Munich,exact_name,100,,,False,False
+13621,Charles Herrmann,Borussia M.Gladbach,2025,884822,Charles Herrmann,Cercle Brugge,exact_name,100,,,False,False
+13633,Kacper Koscierski,Bochum,2024,1058515,Kacper Koscierski,VfL Bochum,exact_name,100,,,False,False
+13634,Jan Bürger,Wolfsburg,2025,1009440,Jan Bürger,VfL Wolfsburg,exact_name,100,,,False,False
+13649,Claudio Echeverri,Bayer Leverkusen,2025,994536,Claudio Echeverri,Girona FC,exact_name,100,,,False,False
+13714,Jenson Seelt,Wolfsburg,2025,617755,Jenson Seelt,Sunderland AFC,exact_name,100,,,False,False
+13725,Luka Vuskovic,Hamburger SV,2025,892160,Luka Vuskovic,Tottenham Hotspur,exact_name,100,,,False,False
+13850,Johan Bakayoko,RasenBallsport Leipzig,2025,565424,Johan Bakayoko,RB Leipzig,exact_name,100,,,False,False
+13851,Ezechiel Banzuzi,RasenBallsport Leipzig,2025,865682,Ezechiel Banzuzi,RB Leipzig,exact_name,100,,,False,False
+13852,Rômulo,RasenBallsport Leipzig,2025,957874,Rômulo,RB Leipzig,exact_name+club,100,,,False,False
+13856,Christian Kofane,Bayer Leverkusen,2025,1364454,Christian Kofane,Bayer 04 Leverkusen,exact_name,100,,,False,False
+13857,Ernest Poku,Bayer Leverkusen,2025,718303,Ernest Poku,AZ Alkmaar,exact_name,100,,,False,False
+13859,Koki Machida,Hoffenheim,2025,415035,Koki Machida,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+13860,Wouter Burger,Hoffenheim,2025,412953,Wouter Burger,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+13861,Leon Avdullahu,Hoffenheim,2025,667457,Leon Avdullahu,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+13862,Adam Kölle,FC Heidenheim,2025,921431,Adam Kölle,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+13863,Yannik Wagner,FC Heidenheim,2025,1153628,Yannik Wagner,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+13864,Cyriaque Irié,Freiburg,2025,1145064,Cyriaque Irié,SC Freiburg,exact_name,100,,,False,False
+13865,Robin Fellhauer,Augsburg,2025,264960,Robin Fellhauer,FC Augsburg,exact_name,100,,,False,False
+13866,Ilyas Ansah,Union Berlin,2025,1035765,Ilyas Ansah,1.FC Union Berlin,exact_name,100,,,False,False
+13867,Matheo Raab,Union Berlin,2025,386685,Matheo Raab,1.FC Union Berlin,exact_name,100,,,False,False
+13868,Lazar Jovanovic,VfB Stuttgart,2025,897505,Lazar Jovanovic,VfB Stuttgart,exact_name,100,,,False,False
+13882,Arkadiusz Pyrka,St. Pauli,2025,599733,Arkadiusz Pyrka,FC St. Pauli,exact_name,100,,,False,False
+13883,Joel Chima Fujita,St. Pauli,2025,697277,Joel Chima Fujita,FC St. Pauli,exact_name,100,,,False,False
+13884,Louis Oppie,St. Pauli,2025,605265,Louis Oppie,FC St. Pauli,exact_name,100,,,False,False
+13885,Andréas Hountondji,St. Pauli,2025,704155,Andréas Hountondji,FC St. Pauli,exact_name,100,,,False,False
+13887,Jobe Bellingham,Borussia Dortmund,2025,796297,Jobe Bellingham,Borussia Dortmund,exact_name,100,,,False,False
+13907,Joël Schmied,FC Cologne,2025,322517,Joël Schmied,1.FC Köln,exact_name,100,,,False,False
+13908,Sebastian Sebulonsen,FC Cologne,2025,592387,Sebastian Sebulonsen,1.FC Köln,exact_name,100,,,False,False
+13909,Kristoffer Lund,FC Cologne,2025,623773,Kristoffer Lund,1.FC Köln,exact_name,100,,,False,False
+13910,Ísak Bergmann Jóhannesson,FC Cologne,2025,579565,Ísak Jóhannesson,1.FC Köln,fuzzy_high,100,,,False,False
+13911,Said El Mala,FC Cologne,2025,1168219,Said El Mala,1.FC Köln,exact_name,100,,,False,False
+13912,Jusuf Gazibegovic,FC Cologne,2025,393745,Jusuf Gazibegovic,1.FC Köln,exact_name,100,,,False,False
+13913,Rav van den Berg,FC Cologne,2025,640556,Rav van den Berg,1.FC Köln,exact_name,100,,,False,False
+13919,Jens Castrop,Borussia M.Gladbach,2025,613192,Jens Castrop,Borussia Mönchengladbach,exact_name,100,,,False,False
+13920,Daniel Elfadli,Hamburger SV,2025,529895,Daniel Elfadli,Hamburger SV,exact_name,100,,,False,False
+13921,Giorgi Gocholeishvili,Hamburger SV,2025,540056,Giorgi Gocholeishvili,FC Shakhtar Donetsk,exact_name,100,,,False,False
+13922,Miro Muheim,Hamburger SV,2025,298603,Miro Muheim,Hamburger SV,exact_name,100,,,False,False
+13923,Nicolás Capaldo,Hamburger SV,2025,649672,Nicolás Capaldo,Hamburger SV,exact_name,100,,,False,False
+13924,Emir Sahiti,Hamburger SV,2025,403177,Emir Sahiti,Hamburger SV,exact_name,100,,,False,False
+13925,Ransford Königsdörffer,Hamburger SV,2025,470038,Ransford Königsdörffer,Hamburger SV,exact_name,100,,,False,False
+13926,Alexander Røssing-Lelesiit,Hamburger SV,2025,1213681,Alexander Røssing-Lelesiit,Hamburger SV,exact_name,100,,,False,False
+13927,Aboubaka Soumahoro,Hamburger SV,2025,1052420,Aboubaka Soumahoro,Hamburger SV,exact_name,100,,,False,False
+13928,Otto Stange,Hamburger SV,2025,1058520,Otto Stange,Hamburger SV,exact_name,100,,,False,False
+13966,Martijn Kaars,St. Pauli,2025,377729,Martijn Kaars,FC St. Pauli,exact_name,100,,,False,False
+13972,Andrija Maksimovic,RasenBallsport Leipzig,2025,952779,Andrija Maksimovic,RB Leipzig,exact_name,100,,,False,False
+13973,Albian Hajdari,Hoffenheim,2025,579459,Albian Hajdari,TSG 1899 Hoffenheim,exact_name,100,,,False,False
+13974,Isaac Schmidt,Werder Bremen,2025,449597,Isaac Schmidt,SV Werder Bremen,exact_name,100,,,False,False
+13981,Aiman Dardari,Augsburg,2025,904723,Aiman Dardari,FC Augsburg,exact_name,100,,,False,False
+13995,Sota Kawasaki,Mainz 05,2025,733371,Sota Kawasaki,1.FSV Mainz 05,exact_name,100,,,False,False
+14008,Ezequiél Fernández,Bayer Leverkusen,2025,664708,Equi Fernández,Bayer 04 Leverkusen,fuzzy+club,87,,,False,True
+14022,William Bøving,Mainz 05,2025,610400,William Bøving,Sportklub Puntigamer Sturm Graz,exact_name,100,,,False,False
+14023,Conrad Harder,RasenBallsport Leipzig,2025,807386,Conrad Harder,RB Leipzig,exact_name,100,,,False,False
+14024,Adam Daghim,Wolfsburg,2025,881297,Adam Daghim,Fußballclub Red Bull Salzburg,exact_name,100,,,False,False
+14025,Alessio Castro-Montes,FC Cologne,2025,340166,Alessio Castro-Montes,Union Saint-Gilloise,exact_name,100,,,False,False
+14036,Fabio Baldé,Hamburger SV,2025,910541,Fábio Baldé,Hamburger SV,exact_name,100,,,False,False
+14058,Cameron Puertas,Werder Bremen,2025,449592,Cameron Puertas,SV Werder Bremen,exact_name,100,,,False,False
+14071,Cassiano Kiala,Bayern Munich,2025,1259870,Cassiano Kiala,Bayern Munich,exact_name,100,,,False,False
+14096,Tobias Weigel,FC Heidenheim,2025,1153630,Tobias Weigel,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+14109,Dmytro Bogdanov,Union Berlin,2025,1045446,Dmytro Bogdanov,1.FC Union Berlin,exact_name,100,,,False,False
+14121,Jan Urbich,Borussia M.Gladbach,2025,820723,Jan Urbich,Borussia Mönchengladbach,exact_name,100,,,False,False
+14123,Wael Mohya,Borussia M.Gladbach,2025,1070979,Wael Mohya,Borussia Mönchengladbach,exact_name,100,,,False,False
+14126,Montrell Culbreath,Bayer Leverkusen,2025,1058514,Montrell Culbreath,Bayer 04 Leverkusen,exact_name,100,,,False,False
+14130,David Santos,Bayern Munich,2025,1118495,David Santos Daiber,Bayern Munich,fuzzy_high,100,,,False,False
+14164,Fabio Moreno Fell,Mainz 05,2025,,,,not_in_tm_data,,,,False,False
+14174,Pharell Hensel,Wolfsburg,2025,1150105,Pharell Hensel,VfL Wolfsburg,exact_name,100,,,False,False
+14177,Livan Burcu,Union Berlin,2025,519872,Livan Burcu,1.FC Union Berlin,exact_name,100,,,False,False
+14187,Kacper Potulski,Mainz 05,2025,1073748,Kacper Potulski,1.FSV Mainz 05,exact_name,100,,,False,False
+14197,Ricky-Jade Jones,St. Pauli,2025,677935,Ricky-Jade Jones,FC St. Pauli,exact_name,100,,,False,False
+14223,Samba Konate,RasenBallsport Leipzig,2025,1380977,Samba Konaté,RB Leipzig,exact_name,100,,,False,False
+14237,Cenny Neumann,FC Cologne,2025,974581,Cenny Neumann,1.FC Köln,exact_name,100,,,False,False
+14252,Tim Schnitzer,Augsburg,2025,1162968,Tim Schnitzer,FC Augsburg,exact_name,100,,,False,False
+14253,Fynn Schenten,FC Cologne,2025,1118293,Fynn Schenten,1.FC Köln,exact_name,100,,,False,False
+14267,Felipe Chávez,"Bayern Munich, FC Cologne",2025,1009441,Felipe Chávez,1.FC Köln,exact_name,100,,,False,False
+14269,Deniz Ofli,Bayern Munich,2025,1081907,Deniz Ofli,Bayern Munich,exact_name,100,,,False,False
+14279,Kota Takai,Borussia M.Gladbach,2025,671108,Kota Takai,Tottenham Hotspur,exact_name,100,,,False,False
+14329,Younes Ebnoutalib,Eintracht Frankfurt,2025,692368,Younes Ebnoutalib,Eintracht Frankfurt,exact_name,100,,,False,False
+14331,Ayoube Amaimouni-Echghouyab,Eintracht Frankfurt,2025,799993,Ayoube Amaimouni-Echghouyab,Eintracht Frankfurt,exact_name,100,,,False,False
+14337,Youssoupha Niang,FC Cologne,2025,944331,Youssoupha Niang,1.FC Köln,exact_name,100,,,False,False
+14338,Jeremy Arévalo,VfB Stuttgart,2025,971663,Jeremy Arévalo,VfB Stuttgart,exact_name,100,,,False,False
+14345,Tomoya Ando,St. Pauli,2025,610795,Tomoya Ando,FC St. Pauli,exact_name,100,,,False,False
+14368,Sander Tangvik,Hamburger SV,2025,549378,Sander Tangvik,Hamburger SV,exact_name,100,,,False,False
+14371,Kento Shiogai,Wolfsburg,2025,1144627,Kento Shiogai,NEC Nijmegen,exact_name,100,,,False,False
+14390,Mathias Rasmussen,St. Pauli,2025,268327,Mathias Rasmussen,Union Saint-Gilloise,exact_name,100,,,False,False
+14398,Louis Lemke,Hamburger SV,2025,1294853,Louis Lemke,Hamburger SV,exact_name,100,,,False,False
+14415,Love Arrhov,Eintracht Frankfurt,2025,1184986,Love Arrhov,Eintracht Frankfurt,exact_name,100,,,False,False
+14419,Jonas Adjetey,Wolfsburg,2025,734676,Jonas Adjetey,FC Basel 1893,exact_name,100,,,False,False
+14420,Luca Reggiani,Borussia Dortmund,2025,1074990,Luca Reggiani,Borussia Dortmund,exact_name,100,,,False,False
+14421,Samuele Inácio,Borussia Dortmund,2025,1058359,Samuele Inácio,Borussia Dortmund,exact_name,100,,,False,False
+14422,Mathis Albert,Borussia Dortmund,2025,1193849,Mathis Albert,Borussia Dortmund,exact_name,100,,,False,False
+14423,Philip Otele,Hamburger SV,2025,678655,Philip Otele,Hamburger SV,exact_name,100,,,False,False
+14428,Hugo Bolin,Borussia M.Gladbach,2025,667251,Hugo Bolin,Borussia Mönchengladbach,exact_name,100,,,False,False
+14451,Christian Conteh,FC Heidenheim,2025,530298,Christian Conteh,1. Fußballclub Heidenheim 1846,exact_name,100,,,False,False
+14455,Uchenna Ogundu,Augsburg,2025,1309324,Uchenna Ogundu,Alanyaspor,exact_name,100,,,False,False
+14461,Rouven Tarnutzer,Freiburg,2025,1159439,Rouven Tarnutzer,SC Freiburg,exact_name,100,,,False,False
+14481,Salim Musah,Werder Bremen,2025,1042472,Salim Musah,SV Werder Bremen,exact_name,100,,,False,False
+14505,Maycon Douglas Cardozo,Bayern Munich,2025,1352339,Maycon Cardozo,Bayern Munich,fuzzy_high,100,,,False,False
+14542,Erblin Osmani,Bayern Munich,2025,1330946,Erblin Osmani,Bayern Munich,exact_name,100,,,False,False
+14551,Shafiq Nandja,Hamburger SV,2025,1125079,Shafiq Nandja,Hamburger SV,exact_name,100,,,False,False
+14567,Linus Güther,Union Berlin,2025,1378338,Linus Güther,1.FC Union Berlin,exact_name,100,,,False,False
+14569,Bara Sapoko Ndiaye,Bayern Munich,2025,1497653,Bara Sapoko Ndiaye,Bayern Munich,exact_name,100,,,False,False
